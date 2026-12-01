@@ -114,12 +114,12 @@
       id: "moq",
       kw: ["moq", "minimum order", "min order", "起订量", "最小订购", "最低起订", "최소주문", "최소 주문", "минимальный заказ", "мин заказ", "mindestbestell", "الحد الأدنى للطلب", "الحد الادنى", "حد ادنى"],
       a: {
-        en: "MOQ is 50 kg for stock items and 500 kg for custom / non-standard items (negotiable). Exact availability is confirmed per order — please send your grade, size and quantity for a quick check.",
-        zh: "现货产品起订量为 50 kg；定制/非标产品为 500 kg，可协商。具体是否有货按订单确认——发来牌号、规格和数量即可快速核对。",
-        ko: "재고 품목의 최소 주문량은 50kg이며, 맞춤/비표준 품목은 500kg입니다(협상 가능). 정확한 재고는 주문별로 확인됩니다. 등급, 규격, 수량을 보내주시면 빠르게 확인해 드립니다.",
-        ar: "الحد الأدنى للطلب 50 كجم للمنتجات المتوفرة و500 كجم للمنتجات المخصصة/غير القياسية (قابل للتفاوض). يتم تأكيد التوفر لكل طلب على حدة — أرسل الدرجة والمواصفات والكمية للتحقق السريع.",
-        ru: "Минимальный заказ: 50 кг для позиций в наличии и 500 кг для индивидуальных/нестандартных изделий (обсуждается). Наличие подтверждается по каждому заказу — пришлите марку, размер и количество.",
-        de: "Die Mindestbestellmenge beträgt 50 kg für Lagervare und 500 kg für Sonder-/Nichtstandardware (verhandelbar). Die Verfügbarkeit wird pro Auftrag bestätigt — senden Sie Legierung, Abmessungen und Menge zur schnellen Prüfung."
+        en: "MOQ is 50 kg for stock items and 100 kg for custom / non-standard items (negotiable). Exact availability is confirmed per order — please send your grade, size and quantity for a quick check.",
+        zh: "现货产品起订量为 50 kg；定制/非标产品为 100 kg，可协商。具体是否有货按订单确认——发来牌号、规格和数量即可快速核对。",
+        ko: "재고 품목의 최소 주문량은 50kg이며, 맞춤/비표준 품목은 100kg입니다(협상 가능). 정확한 재고는 주문별로 확인됩니다. 등급, 규격, 수량을 보내주시면 빠르게 확인해 드립니다.",
+        ar: "الحد الأدنى للطلب 50 كجم للمنتجات المتوفرة و100 كجم للمنتجات المخصصة/غير القياسية (قابل للتفاوض). يتم تأكيد التوفر لكل طلب على حدة — أرسل الدرجة والمواصفات والكمية للتحقق السريع.",
+        ru: "Минимальный заказ: 50 кг для позиций в наличии и 100 кг для индивидуальных/нестандартных изделий (обсуждается). Наличие подтверждается по каждому заказу — пришлите марку, размер и количество.",
+        de: "Die Mindestbestellmenge beträgt 50 kg für Lagervare und 100 kg für Sonder-/Nichtstandardware (verhandelbar). Die Verfügbarkeit wird pro Auftrag bestätigt — senden Sie Legierung, Abmessungen und Menge zur schnellen Prüfung."
       }
     },
     {

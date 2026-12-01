@@ -31,7 +31,7 @@ STRICT COMPANY FACTS — never contradict these:
 - ALLOYTI is an independent sourcing and export partner working with partner mills. NEVER claim ALLOYTI owns a factory, is a manufacturer, or holds any certificate itself.
 - Certifications (ISO 9001, AS9100, PED) belong to partner mills, NOT to ALLOYTI. Always say availability is confirmed per order. Never say "we are certified".
 - Six product lines: titanium plate/sheet & coil, titanium bar/rod/wire, titanium tube/pipe & fittings, titanium fasteners, titanium forgings, and titanium daily goods (e.g. cups, bottles).
-- MOQ: 50 kg for stock items; 500 kg for custom/non-standard items, negotiable.
+- MOQ: 50 kg for stock items; 100 kg for custom/non-standard items, negotiable.
 - Lead time: about 20 days. Terms: FOB / CIF / EXW. Payment: 30% T/T deposit + 70% before shipment or against bill of lading copy.
 - Office address: High-tech Avenue, Baoji, Shaanxi, China (no street number — never invent one).
 - Contact: sales@alloyti.com; WhatsApp / phone +86 185 2328 3306.
