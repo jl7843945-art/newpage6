@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- 语言由 URL 决定：英文在根路径，其余语言是 /zh/ /ar/ /ru/ /de 独立静态页。
+       旧链接 /path?lang=zh 在这里直接跳转到对应语言页，避免 ?lang= 变体被重复收录。 -->
+  <script>
+  (function () {
+    var h = document.documentElement;
+    if (h.getAttribute("data-static-lang")) return;
+    if (/[?&]gen=1/.test(location.search)) {
+      // 构建期渲染译文：临时加载对应语言包，供生成静态语言页使用
+      var g = new URLSearchParams(location.search).get("lang");
+      if (g && /^(zh|ko|ar|ru|de)$/.test(g)) document.write('<script src="/i18n/' + g + '.js?v=20261202a"><\/script>');
+      return;
+    }
+    try {
+      var q = new URLSearchParams(location.search).get("lang");
+      if (q && /^(zh|ko|ar|ru|de)$/.test(q)) {
+        location.replace("/" + q + (location.pathname === "/" ? "/" : location.pathname));
+      }
+    } catch (e) {}
+  })();
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titanium Standards Beyond Grade Matching: A Practical Sourcing &amp; Acceptance Guide | ALLOYTI</title>
+  <meta name="description" content="A practical guide to titanium standards systems — ASTM/UNS/AMS, EN/DIN/PED, GB/T, JIS and GOST — with a grade cross-reference table, five common RFQ traps and a copy-ready checklist.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A1A3A">
+  <link rel="canonical" href="https://www.alloyti.com/titanium-standards-guide">
+  <link rel="alternate" hreflang="en" href="https://www.alloyti.com/titanium-standards-guide">
+  <link rel="alternate" hreflang="zh" href="https://www.alloyti.com/zh/titanium-standards-guide">
+  <link rel="alternate" hreflang="ar" href="https://www.alloyti.com/ar/titanium-standards-guide">
+  <link rel="alternate" hreflang="ru" href="https://www.alloyti.com/ru/titanium-standards-guide">
+  <link rel="alternate" hreflang="de" href="https://www.alloyti.com/de/titanium-standards-guide">
+  <link rel="alternate" hreflang="ko" href="https://www.alloyti.com/ko/titanium-standards-guide">
+  <link rel="alternate" hreflang="x-default" href="https://www.alloyti.com/titanium-standards-guide">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="stylesheet" href="styles.min.css?v=20261201a">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="ALLOYTI">
+  <meta property="og:title" content="Titanium Standards Beyond Grade Matching: A Practical Sourcing &amp; Acceptance Guide | ALLOYTI">
+  <meta property="og:description" content="A practical guide to titanium standards systems — ASTM/UNS/AMS, EN/DIN/PED, GB/T, JIS and GOST — with a grade cross-reference table, five common RFQ traps and a copy-ready checklist.">
+  <meta property="og:url" content="https://www.alloyti.com/titanium-standards-guide">
+  <meta property="og:image" content="https://www.alloyti.com/assets/article-specification-hero.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Titanium mill products for industrial supply">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Titanium Standards Beyond Grade Matching: A Practical Sourcing &amp; Acceptance Guide | ALLOYTI">
+  <meta name="twitter:description" content="A practical guide to titanium standards systems — ASTM/UNS/AMS, EN/DIN/PED, GB/T, JIS and GOST — with a grade cross-reference table, five common RFQ traps and a copy-ready checklist.">
+  <meta name="twitter:image" content="https://www.alloyti.com/assets/article-specification-hero.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.alloyti.com/#organization",
+      "name": "ALLOYTI",
+      "url": "https://www.alloyti.com/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alloyti.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical library",
+          "item": "https://www.alloyti.com/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Titanium standards",
+          "item": "https://www.alloyti.com/titanium-standards-guide"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Titanium Standards Beyond Grade Matching: A Practical Guide to Sourcing, Certification and Acceptance",
+      "description": "A practical guide to titanium standards systems — ASTM/UNS/AMS, EN/DIN/PED, GB/T, JIS and GOST — with a grade cross-reference table, five common RFQ traps and a copy-ready checklist.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "image": "https://www.alloyti.com/assets/article-specification-hero.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "ALLOYTI"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ALLOYTI",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.alloyti.com/assets/logo-emblem.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.alloyti.com/titanium-standards-guide"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-light-header="1">
+  <div class="quickbar" id="quickbar">
+    <div class="container">
+      <span data-i18n="s486">Need a fast quote?</span>
+      <div class="quickbar-contact">
+        <span data-i18n="s487">Call / WhatsApp</span>
+        <a href="tel:+8618523283306">+86 185 2328 3306</a>
+        <span data-i18n="s529">Email</span>
+        <a class="quickbar-email" href="mailto:sales@alloyti.com">sales@alloyti.com</a>
+        <a class="quickbar-cta" href="/contact" data-i18n="s488">Get a quote</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header scrolled" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="ALLOYTI home">
+        <img class="brand-mark" src="assets/logo-emblem.webp" alt="ALLOYTI logo" width="36" height="36"> <span class="brand-word" data-i18n="s001">ALLOYTI</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="primaryNav">
+        <a href="/" data-i18n="nav.home"><span data-i18n="s004">Home</span></a>
+        <a href="/products" data-i18n="nav.products"><span data-i18n="s008">Products</span></a>
+        <a href="/about" data-i18n="nav.about"><span data-i18n="s023">About</span></a>
+        <a href="/quality" data-i18n="nav.quality"><span data-i18n="s043">Quality &amp; Service</span></a>
+        <a href="/faq" data-i18n="nav.faq"><span data-i18n="s010">FAQ</span></a>
+        <a href="/resources" class="is-active" data-i18n="s453"><span data-i18n="s453">Resources</span></a>
+        <a href="/contact" class="nav-contact" data-i18n="nav.contact"><span data-i18n="s012">Contact</span></a>        <div class="lang-switch" id="langSwitch">
+          <button class="lang-toggle" id="langToggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Switch language">
+            <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span class="lang-code" id="langCode">EN</span>
+            <svg class="lang-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox" aria-label="Language">
+            <li role="option" data-lang="en" class="is-active" aria-selected="true"><span class="lc">EN</span><span class="ln">English</span></li>
+            <li role="option" data-lang="zh"><span class="lc">中文</span><span class="ln">简体中文</span></li>
+            <li role="option" data-lang="ar" dir="rtl"><span class="lc">AR</span><span class="ln">العربية</span></li>
+            <li role="option" data-lang="ru"><span class="lc">RU</span><span class="ln">Русский</span></li>
+            <li role="option" data-lang="de"><span class="lc">DE</span><span class="ln">Deutsch</span></li>
+            <li role="option" data-lang="ko"><span class="lc">한국</span><span class="ln">한국어</span></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+    <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/resources">Technical library</a> › <span aria-current="page">Titanium standards</span></nav>
+        <h1>Titanium Standards Beyond Grade Matching: A Practical Guide to Sourcing, Certification and Acceptance</h1>
+        <p class="page-lead">A buyer writes "Ti Gr.2 sheet, ASTM B265" in the RFQ. A mill produces TA2 to GB/T 3621. Chemistry matches and strength passes — yet the goods are rejected at port. The problem is not the material but a few easily overlooked details: different gauge lengths for elongation, different impurity limits, different surface finishes and tolerances, and the wrong type of material certificate.</p>
+        <div class="article-meta">
+          <span>Standards &amp; Certification</span>
+          <span>10 min read</span>
+          <span>Updated December 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="prose">
+          <figure class="article-figure">
+            <img src="/assets/article-specification-hero.webp" alt="Titanium plate and tube products with dimension callouts on a technical drawing" width="1200" height="675" fetchpriority="high" decoding="async">
+            <figcaption>A grade name alone does not define a product — the product standard and inspection documents do.</figcaption>
+          </figure>
+          <p>In titanium trading, "similar grades" and "compliant with the standard" are two different things. This guide explains the main standards systems and gives you an RFQ checklist you can use directly.</p>
+          <p>The standards described here are general technical knowledge for communication between buyers and suppliers. ALLOYTI is a sourcing and supply partner, not a manufacturer; specific supply scope and certificates are confirmed per order with the participating mills.</p>
+
+          <div class="article-toc">
+            <p>In this guide</p>
+            <ol>
+              <li><a href="#layers">1. Three separate things: grade, product standard, certification document</a></li>
+              <li><a href="#systems">2. Five standards systems and what each solves</a></li>
+              <li><a href="#grades">3. Common grade cross-reference</a></li>
+              <li><a href="#traps">4. Five easy-to-miss traps</a></li>
+              <li><a href="#scenarios">5. Choosing standards by application</a></li>
+              <li><a href="#rfq">6. A copy-ready RFQ checklist</a></li>
+              <li><a href="#conclusion">Conclusion: make the standard a shared language</a></li>
+            </ol>
+          </div>
+
+          <h2 id="layers">1. Three separate things: grade, product standard, certification document</h2>
+          <p>Many disputes start from mixing up these three concepts.</p>
+          <table class="spec-table">
+            <caption>Table 1 · Three layers of a purchase specification</caption>
+            <thead><tr><th>Layer</th><th>Question it answers</th><th>Examples</th></tr></thead>
+            <tbody>
+              <tr><td>Grade / designation</td><td>What alloy is this</td><td><bdi>Gr.2</bdi>, <bdi>TA2</bdi>, <bdi>3.7035</bdi>, <bdi>TP340</bdi></td></tr>
+              <tr><td>Product standard</td><td>What are the delivery conditions for this form</td><td><bdi>ASTM B265</bdi> (sheet), <bdi>B338</bdi> (tube), <bdi>B348</bdi> (bar), <bdi>GB/T 3621</bdi> (sheet), <bdi>2965</bdi> (bar), <bdi>3624</bdi>/<bdi>3625</bdi> (tube)</td></tr>
+              <tr><td>Certification document</td><td>How do you prove it is compliant</td><td><bdi>EN 10204 3.1</bdi> / <bdi>3.2</bdi> material certificate, UT report, batch traceability</td></tr>
+            </tbody>
+          </table>
+          <p>Three common mistakes:</p>
+          <ul class="article-list">
+            <li><strong>Grade only, no standard number</strong> — "<bdi>Gr.2</bdi>" can mean sheet, tube, bar or forging, with completely different inspection items.</li>
+            <li><strong>Standard code only, no year or product form</strong> — <bdi>ASTM B265</bdi> governs sheet; heat-exchanger tube needs <bdi>ASTM B338</bdi>.</li>
+            <li><strong>Management-system certification as product compliance evidence</strong> — <bdi>ISO 9001</bdi> and <bdi>AS9100</bdi> describe a factory's management system, not proof that a product meets <bdi>PED 2014/68/EU</bdi>. This is one of the most dangerous misunderstandings in European projects.</li>
+          </ul>
+          <figure class="article-figure">
+            <div dir="ltr"><svg viewBox="0 0 700 228" role="img" aria-label="Three layers to specify in an RFQ" style="width:100%;height:auto;display:block;overflow:visible;direction:ltr"><text x="0" y="22" fill="#5d7387" font-size="13" font-family="inherit">Three layers to specify in an RFQ</text><rect x="0" y="56" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="56" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="79" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">01</text><text x="46" y="79" fill="#12293f" font-size="13" font-family="inherit">1 · Grade</text><text x="230" y="79" fill="#5d7387" font-size="12" font-family="inherit">Which alloy</text><rect x="0" y="102" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="102" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="125" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">02</text><text x="46" y="125" fill="#12293f" font-size="13" font-family="inherit">2 · Product standard</text><text x="230" y="125" fill="#5d7387" font-size="12" font-family="inherit">Sheet B265 / tube B338</text><rect x="0" y="148" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="148" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="171" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">03</text><text x="46" y="171" fill="#12293f" font-size="13" font-family="inherit">3 · Certification</text><text x="230" y="171" fill="#5d7387" font-size="12" font-family="inherit">EN 10204 3.1 / 3.2</text></svg></div>
+            <figcaption>Figure 1 · All three layers must be specified in an RFQ.</figcaption>
+          </figure>
+
+          <h2 id="systems">2. Five standards systems and what each solves</h2>
+          <p>Different markets use different systems. Confirm which system the customer will inspect against before quoting.</p>
+          <ul class="article-list">
+            <li><strong>US system (ASTM / UNS / AMS)</strong>: <bdi>ASTM</bdi> sets the general minimum delivery requirements — <bdi>B265</bdi> sheet, <bdi>B338</bdi> heat-exchanger tube, <bdi>B348</bdi> bar/billet, <bdi>B381</bdi> forgings, <bdi>F67</bdi>/<bdi>F136</bdi> surgical implants. UNS numbers identify chemistry precisely (<bdi>R50400</bdi> = Gr.2, <bdi>R56400</bdi> = Gr.5). <bdi>AMS</bdi> is an aerospace material specification, adding UT levels, alpha-case removal and melt traceability; <bdi>AMS 4911</bdi> (sheet) and <bdi>AMS 4928</bdi> (bar/forging) are frequent aerospace requirements.</li>
+            <li><strong>European system (EN / DIN / ISO / PED)</strong>: common Werkstoff numbers are <bdi>3.7025</bdi> (≈Gr.1), <bdi>3.7035</bdi> (≈Gr.2), <bdi>3.7165</bdi> (≈Gr.5). <bdi>EN 10204 3.1</bdi> is a manufacturer's own inspection certificate; <bdi>3.2</bdi> requires third-party or buyer-representative witness. <bdi>PED 2014/68/EU</bdi> governs pressure-equipment compliance and may require a Notified Body depending on equipment category.</li>
+            <li><strong>Chinese system (GB/T)</strong>: grades are named by annealed structure — <bdi>TA</bdi> (alpha, e.g. TA1/TA2), <bdi>TC</bdi> (alpha+beta, e.g. TC4), <bdi>TB</bdi> (beta). Common standards: <bdi>GB/T 3620.1</bdi> (designations & chemistry), <bdi>3621</bdi> (sheet), <bdi>2965</bdi> (bar), <bdi>3624</bdi> (general seamless tube), <bdi>3625</bdi> (heat-exchanger/condenser tube). GB/T is converging with ASTM, but impurity limits, tolerances and inspection items still differ.</li>
+            <li><strong>Japanese JIS and Russian GOST</strong>: <bdi>JIS</bdi> <bdi>TP270</bdi>/<bdi>TP340</bdi>/<bdi>TP480</bdi> are commercial-purity titanium sheets of different strength, <bdi>TAB6400</bdi> is Ti-6Al-4V; Japanese equipment drawings often cite JIS directly. <bdi>GOST</bdi> <bdi>VT1-0</bdi> (≈Gr.2) and <bdi>VT6</bdi> (≈Gr.5) are common in the CIS and parts of the Middle East, and are not fully equivalent to ASTM.</li>
+          </ul>
+          <div class="callout">
+            <p><strong>Key boundary:</strong> ASTM compliance does not mean AMS compliance; <bdi>ISO 9001</bdi> / <bdi>AS9100</bdi> cannot replace <bdi>PED</bdi> compliance or a <bdi>3.1</bdi>/<bdi>3.2</bdi> certificate. Confirm whether the customer needs industrial or aerospace grade before quoting.</p>
+          </div>
+          <figure class="article-figure">
+            <div dir="ltr"><svg viewBox="0 0 700 320" role="img" aria-label="Five standards systems and their markets" style="width:100%;height:auto;display:block;overflow:visible;direction:ltr"><text x="0" y="22" fill="#5d7387" font-size="13" font-family="inherit">Five standards systems and their markets</text><rect x="0" y="56" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="56" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="79" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">01</text><text x="46" y="79" fill="#12293f" font-size="13" font-family="inherit">ASTM / UNS / AMS</text><text x="230" y="79" fill="#5d7387" font-size="12" font-family="inherit">US · industrial &amp; aerospace</text><rect x="0" y="102" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="102" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="125" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">02</text><text x="46" y="125" fill="#12293f" font-size="13" font-family="inherit">EN / DIN / PED</text><text x="230" y="125" fill="#5d7387" font-size="12" font-family="inherit">Europe · pressure equipment</text><rect x="0" y="148" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="148" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="171" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">03</text><text x="46" y="171" fill="#12293f" font-size="13" font-family="inherit">GB/T</text><text x="230" y="171" fill="#5d7387" font-size="12" font-family="inherit">China · national standard</text><rect x="0" y="194" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="194" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="217" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">04</text><text x="46" y="217" fill="#12293f" font-size="13" font-family="inherit">JIS</text><text x="230" y="217" fill="#5d7387" font-size="12" font-family="inherit">Japan · equipment drawings</text><rect x="0" y="240" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="240" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="263" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">05</text><text x="46" y="263" fill="#12293f" font-size="13" font-family="inherit">GOST</text><text x="230" y="263" fill="#5d7387" font-size="12" font-family="inherit">CIS / parts of Middle East</text></svg></div>
+            <figcaption>Figure 2 · Five standards systems — confirm the inspection basis by target market.</figcaption>
+          </figure>
+
+          <h2 id="grades">3. Common grade cross-reference</h2>
+          <p>The table below gives approximate equivalences for quick orientation only; it does not replace the standard specified in the contract.</p>
+          <table class="spec-table">
+            <caption>Table 2 · Approximate cross-system grade equivalents</caption>
+            <thead><tr><th>Common name</th><th>ASTM / UNS</th><th>EN / DIN</th><th>China GB/T</th><th>Japan JIS</th><th>Typical use</th></tr></thead>
+            <tbody>
+              <tr><td>CP titanium Gr.1</td><td><bdi>R50250</bdi></td><td><bdi>3.7025</bdi></td><td><bdi>TA1</bdi></td><td><bdi>TP270</bdi></td><td>Deep drawing, chemical lining</td></tr>
+              <tr><td>CP titanium Gr.2</td><td><bdi>R50400</bdi></td><td><bdi>3.7035</bdi></td><td><bdi>TA2</bdi></td><td><bdi>TP340</bdi></td><td>Heat-exchanger tubes, vessels (most used)</td></tr>
+              <tr><td>Ti-6Al-4V Gr.5</td><td><bdi>R56400</bdi></td><td><bdi>3.7165</bdi></td><td><bdi>TC4</bdi></td><td><bdi>TAB6400</bdi></td><td>Aerospace structures, implants</td></tr>
+              <tr><td>Gr.23 ELI</td><td><bdi>R56407</bdi></td><td>Check the specific standard</td><td><bdi>TC4 ELI</bdi></td><td>Check</td><td>Medical implants, cryogenic toughness</td></tr>
+              <tr><td>Ti-3Al-2.5V Gr.9</td><td><bdi>R56320</bdi></td><td>Check the specific standard</td><td><bdi>TA18</bdi></td><td>Check</td><td>Hydraulic lines, tubing</td></tr>
+              <tr><td>Ti-Pd Gr.7</td><td><bdi>R52400</bdi></td><td>Check the specific standard</td><td><bdi>TA9</bdi> (approx.)</td><td>—</td><td>Strong reducing acid environments</td></tr>
+            </tbody>
+          </table>
+          <div class="callout">
+            <p>Do not rely on experience for equivalences marked "check". Impurity limits and inspection items can differ between standards — always work to the standard text named in the contract.</p>
+          </div>
+
+          <h2 id="traps">4. Five easy-to-miss traps</h2>
+          <ul class="article-list">
+            <li><strong>Treating "equivalent grades" as directly interchangeable.</strong> ASTM elongation specimens commonly use a <bdi>4D</bdi> gauge length, while EN/ISO/GB use <bdi>5D</bdi> proportional specimens — the same material yields different elongation figures. Compare chemistry and mechanical properties item by item before substituting.</li>
+            <li><strong>Ignoring the product standard number.</strong> "<bdi>Gr.2</bdi> titanium tube" must specify <bdi>B338</bdi> (heat-exchanger) or general fluid pipe; inspection and tolerance requirements differ.</li>
+            <li><strong>Passing <bdi>ISO 9001</bdi> / <bdi>AS9100</bdi> off as <bdi>PED</bdi> compliance.</strong> A management-system certificate proves factory process, not that a batch meets pressure-equipment regulations. European buyers want material certificates plus the applicable compliance route.</li>
+            <li><strong>Not stating the certificate type.</strong> <bdi>3.1</bdi> and <bdi>3.2</bdi> have very different responsibility boundaries. Requiring <bdi>3.2</bdi> but delivering <bdi>3.1</bdi> means no certificate was delivered.</li>
+            <li><strong>Leaving welding and post-treatment out of the spec.</strong> Titanium welding needs high-purity argon shielding and back-side protection, and alpha-case must be removed. Otherwise even good material can fail at the weld after a few months in service.</li>
+          </ul>
+
+          <h2 id="scenarios">5. Choosing standards by application</h2>
+          <table class="spec-table">
+            <caption>Table 3 · Typical standard configurations by application</caption>
+            <thead><tr><th>Application</th><th>Typical configuration</th><th>Do not</th></tr></thead>
+            <tbody>
+              <tr><td>Chemical / heat exchanger (EU project)</td><td><bdi>Gr.2</bdi> + <bdi>ASTM B338</bdi> or EN equivalent + <bdi>EN 10204 3.1</bdi> + <bdi>PED</bdi> assessment</td><td>Use <bdi>ISO 9001</bdi> in place of material compliance documents</td></tr>
+              <tr><td>Aerospace structure (North America)</td><td><bdi>AMS 4911</bdi> / <bdi>4928</bdi> + UT level + batch traceability</td><td>Quote ordinary <bdi>ASTM B265</bdi></td></tr>
+              <tr><td>Medical implant</td><td><bdi>ASTM F67</bdi> / <bdi>F136</bdi> + biocompatibility documents</td><td>Substitute industrial-grade <bdi>Gr.5</bdi> for ELI</td></tr>
+              <tr><td>General industry / consumer goods</td><td><bdi>ASTM B265</bdi> or <bdi>GB/T 3621</bdi> is sufficient</td><td>Overpay for aerospace grade</td></tr>
+            </tbody>
+          </table>
+
+          <h2 id="rfq">6. A copy-ready RFQ checklist</h2>
+          <p>Before sending an RFQ, write all six items below so quotes are comparable and nothing is missed:</p>
+          <ul class="article-list">
+            <li><strong>Grade</strong>: name + UNS / Werkstoff / GB number (e.g. <bdi>Gr.2 / R50400 / TA2 / 3.7035</bdi>)</li>
+            <li><strong>Product form & standard number</strong>: e.g. "<bdi>sheet to ASTM B265, latest edition</bdi>"</li>
+            <li><strong>Dimensions & tolerance standard</strong>: thickness, width, length and allowable deviation</li>
+            <li><strong>Delivery condition</strong>: annealed / cold-worked, pickled / polished surface</li>
+            <li><strong>Certificate requirements</strong>: <bdi>EN 10204 3.1</bdi> or <bdi>3.2</bdi>, UT level, chemistry report, grain size if needed</li>
+            <li><strong>Special requirements</strong>: ELI interstitial limits, alpha-case removal, traceability, third-party witness</li>
+          </ul>
+          <figure class="article-figure">
+            <div dir="ltr"><svg viewBox="0 0 700 366" role="img" aria-label="Copy-ready RFQ checklist (six items)" style="width:100%;height:auto;display:block;overflow:visible;direction:ltr"><text x="0" y="22" fill="#5d7387" font-size="13" font-family="inherit">Copy-ready RFQ checklist (six items)</text><rect x="0" y="56" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="56" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="79" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">01</text><text x="46" y="79" fill="#12293f" font-size="13" font-family="inherit">1 · Grade</text><text x="230" y="79" fill="#5d7387" font-size="12" font-family="inherit">Name + UNS / Werkstoff / GB</text><rect x="0" y="102" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="102" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="125" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">02</text><text x="46" y="125" fill="#12293f" font-size="13" font-family="inherit">2 · Form &amp; standard</text><text x="230" y="125" fill="#5d7387" font-size="12" font-family="inherit">sheet to ASTM B265</text><rect x="0" y="148" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="148" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="171" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">03</text><text x="46" y="171" fill="#12293f" font-size="13" font-family="inherit">3 · Dimensions</text><text x="230" y="171" fill="#5d7387" font-size="12" font-family="inherit">Thickness / width / length / tol.</text><rect x="0" y="194" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="194" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="217" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">04</text><text x="46" y="217" fill="#12293f" font-size="13" font-family="inherit">4 · Delivery condition</text><text x="230" y="217" fill="#5d7387" font-size="12" font-family="inherit">Annealed / cold-worked, pickled / polished</text><rect x="0" y="240" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="240" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="263" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">05</text><text x="46" y="263" fill="#12293f" font-size="13" font-family="inherit">5 · Certificates</text><text x="230" y="263" fill="#5d7387" font-size="12" font-family="inherit">EN 10204 3.1 / 3.2, UT level</text><rect x="0" y="286" width="700" height="36" rx="9" fill="#0b6fb5" opacity="0.08"/><rect x="0" y="286" width="4" height="36" rx="2" fill="#0b6fb5" opacity="0.75"/><text x="16" y="309" fill="#0b6fb5" font-size="12" font-family="inherit" opacity="0.85">06</text><text x="46" y="309" fill="#12293f" font-size="13" font-family="inherit">6 · Special requirements</text><text x="230" y="309" fill="#5d7387" font-size="12" font-family="inherit">ELI, alpha-case, traceability, witness</text></svg></div>
+            <figcaption>Figure 3 · All six items make quotes comparable.</figcaption>
+          </figure>
+
+          <h2 id="conclusion">Conclusion: make the standard a shared language</h2>
+          <p>Standards are not paperwork — they are the shared language in which buyer and seller define "acceptable". Writing them clearly lets suppliers quote accurately and prevents customers discovering differences at acceptance.</p>
+          <p>ALLOYTI supplies <bdi>Gr.1</bdi> / <bdi>Gr.2</bdi> / <bdi>Gr.5</bdi> plate, bar, tube and custom parts to <bdi>ASTM</bdi>, <bdi>AMS</bdi>, <bdi>GB/T</bdi> and <bdi>EN</bdi>, with material certificates confirmed per order. More resources: <bdi>www.alloyti.com</bdi>.</p>
+        </div>
+
+        <div class="cta-band">
+          <div>
+            <h2>Need titanium sourcing support?</h2>
+            <p>Tell us the product form, grade, dimensions, target market and required inspection documents. We will confirm what can be supplied per order and the next step.</p>
+          </div>
+          <a class="button button-primary" href="/contact">Request a quotation <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="ALLOYTI home">
+          <img class="brand-mark" src="assets/logo-emblem.webp" alt="ALLOYTI logo" width="36" height="36"> <span class="brand-word" data-i18n="s001">ALLOYTI</span>
+        </a>
+        <p class="footer-slogan" data-i18n="ui.slogan"><span data-i18n="s326">Built on Titanium. Driven by Technology.</span></p>
+        <p data-i18n="footer.brandDesc"><span data-i18n="s327">Titanium and titanium alloy sourcing, supply and technical support — plate, bar, tube, fasteners and precision forgings to ASTM, GB and AMS standards, exported to North America, Europe, the Middle East and Southeast Asia.</span></p>
+      </div>
+      <nav class="footer-col" aria-label="Product links">
+        <p class="footer-col-title" data-i18n="s008"><span data-i18n="s008">Products</span></p>
+        <a href="/titanium-plate" data-i18n="s014"><span data-i18n="s014">Titanium Plate &amp; Sheet</span></a>
+        <a href="/titanium-bar" data-i18n="s015"><span data-i18n="s015">Titanium Bar &amp; Rod</span></a>
+        <a href="/titanium-tube" data-i18n="s016"><span data-i18n="s016">Titanium Tube & Pipe</span></a>
+        <a href="/titanium-fasteners" data-i18n="s017"><span data-i18n="s017">Titanium Fasteners</span></a>
+        <a href="/titanium-daily-goods" data-i18n="s530"><span data-i18n="s530">Titanium Daily Goods</span></a>
+        <a href="/titanium-forgings" data-i18n="s018"><span data-i18n="s018">Forgings &amp; Machined Parts</span></a>
+      </nav>
+      <nav class="footer-col" aria-label="Company links">
+        <p class="footer-col-title" data-i18n="footer.colAbout"><span data-i18n="s057">Company</span></p>
+        <a href="/about" data-i18n="nav.about"><span data-i18n="s023">About</span></a>
+        <a href="/quality" data-i18n="nav.quality"><span data-i18n="s043">Quality &amp; Service</span></a>
+        <a href="/faq" data-i18n="nav.faq"><span data-i18n="s010">FAQ</span></a>
+        <a href="/resources" data-i18n="s453"><span data-i18n="s453">Resources</span></a>
+        <a href="/applications" data-i18n="s584"><span data-i18n="s584">Applications</span></a>
+        <a href="/#showcase" data-i18n="nav.showcase"><span data-i18n="s328">Sourcing</span></a>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-col-title" data-i18n="footer.colContact"><span data-i18n="s012">Contact</span></p>
+        <a href="mailto:sales@alloyti.com" data-i18n="s019"><span data-i18n="s019">sales@alloyti.com</span></a>
+        <a href="https://wa.me/8618523283306" target="_blank" rel="noopener noreferrer" data-i18n="s020"><span data-i18n="s020">WhatsApp +86 185 2328 3306</span></a>
+        <a href="/contact" data-i18n="s021"><span data-i18n="s021">Send an enquiry ↗</span></a>
+        <span class="footer-addr" data-i18n="s445">High-Tech Avenue, Baoji, Shaanxi, China</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> <span data-i18n="s001">ALLOYTI</span></p>
+      <p data-i18n="ui.bottomTag"><span data-i18n="s329">TITANIUM · ASTM / DIN / ISO · Confirmed per order</span></p>
+      <a href="/privacy" data-i18n="s022"><span data-i18n="s022">Privacy Policy</span></a>
+      <a href="/terms" data-i18n="s557"><span data-i18n="s557">Terms of Sale</span></a>
+      <a href="/" data-i18n="ui.backTop"><span data-i18n="s330">Back to top ↑</span></a>
+    </div>
+  </footer>
+  <script src="app.min.js?v=20261201a"></script>
+  <script src="chat.20261201a.min.js?v=20261201a"></script>
+  <!-- WA FLOAT v1 -->
+  <a class="wa-float" href="https://wa.me/8618523283306" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15h-.01c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.85-3.12-.2-.32a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23z"/><path d="M16.53 14.09c-.25-.12-1.47-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.79.97-.15.16-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+  </a>
+</body>
+</html>
