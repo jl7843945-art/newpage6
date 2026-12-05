@@ -701,3 +701,8 @@ h1,h2,h3{color:var(--ink)!important}
 
 /* P2-4 证据链：4 条事实按 2x2 排布，填满网格 */
 .verify-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+
+/* REF HOME UPGRADE 20261205 */
+.scene-card>a{display:block;position:relative;z-index:3;height:100%;color:inherit;text-decoration:none}
+.scene-card>a:focus-visible{outline:2px solid #7fc4ff;outline-offset:-3px}
+.hero-band{margin-top:22px!important}
