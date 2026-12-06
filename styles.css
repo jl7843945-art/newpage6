@@ -1309,3 +1309,7 @@ table,.table,table th,table td{
 .ref-entry .section-foot{margin-top:0}
 @media(max-width:900px){.ref-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.ref-service-grid{grid-template-columns:1fr}}
+
+/* PRODUCT INTRO FONT 20261206B — 加宽文字块填满空白 */
+.section-heading p[data-i18n="products.intro"]{font-size:1.5rem!important;line-height:1.55!important;max-width:900px!important}
+@media(max-width:900px){.section-heading p[data-i18n="products.intro"]{font-size:1.25rem!important;line-height:1.55!important;max-width:100%!important}}
