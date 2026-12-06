@@ -1098,3 +1098,214 @@ h1,h2,h3{color:var(--ink)!important}
 
 /* PRODUCT INTRO FONT 20261206 */
 .section-heading p[data-i18n="products.intro"]{font-size:1.125rem!important;line-height:1.6!important;max-width:560px!important}
+
+/* ===== REF DARK THEME 20261206 ===== */
+:root{
+  --bg:#0b1726!important;
+  --bg-soft:#142438!important;
+  --panel:rgba(20,36,56,.88)!important;
+  --panel-solid:#142438!important;
+  --ink:#f2f7fc!important;
+  --ink-2:#cbdbea!important;
+  --muted:#94abc0!important;
+  --line:rgba(150,200,235,.20)!important;
+  --accent:#1e9fe0!important;
+  --accent-2:#4bb8f0!important;
+  --accent-gold:#d8b15a!important;
+  --accent-soft:rgba(30,159,224,.14)!important;
+  --dark:#071320!important;
+  --dark-2:#0d1e30!important;
+  --dark-line:rgba(75,184,240,.24)!important;
+  --shadow:0 18px 50px -28px rgba(0,0,0,.75)!important;
+  --shadow-sm:0 6px 22px -14px rgba(0,0,0,.6)!important;
+}
+html,body{background:var(--bg)!important;color:var(--ink)!important}
+body{background-image:none!important}
+::selection{background:rgba(30,159,224,.35)!important;color:#fff!important}
+
+/* 头部：深藏青导航 + 亮蓝强调 */
+.site-header,.site-header.scrolled{
+  background:#0b1726!important;
+  border-bottom:1px solid var(--line)!important;
+  box-shadow:0 8px 24px -18px rgba(0,0,0,.8)!important;
+  backdrop-filter:none!important;
+}
+.site-header .nav-links>a,.site-header .nav-links a[data-i18n]{
+  color:var(--ink-2)!important;
+}
+.site-header .nav-links>a:hover,.site-header .nav-links>a.is-active{color:var(--accent)!important}
+.site-header .nav-links a.nav-contact,
+.site-header .nav-links a.nav-contact:hover{
+  background:var(--accent)!important;color:#fff!important;
+  border:1px solid var(--accent)!important;
+  border-radius:6px!important;
+}
+.brand,.brand-word{color:#fff!important;-webkit-text-fill-color:#fff!important}
+.lang-toggle{background:#132438!important;border-color:var(--line)!important;color:var(--ink)!important}
+.lang-menu{background:#142438!important;border-color:var(--line)!important}
+.lang-menu li{color:var(--ink)!important}
+.lang-menu li.is-active{background:rgba(30,159,224,.20)!important;color:#fff!important}
+.quickbar{background:#071320!important}
+.quickbar a{color:#cbdbea!important}
+.quickbar-cta{background:var(--accent)!important;color:#fff!important}
+.quickbar-cta:hover{background:var(--accent-2)!important}
+
+/* Hero：深底 + 白色大标题 + 亮蓝强调 */
+.hero,.hero-band{background:var(--dark)!important;color:#fff!important}
+.hero-copy h1,.hero-copy h1 span,.hero-copy p,.hero-copy li{color:#fff!important}
+.hero-copy h1 span,.hero-copy .accent{color:var(--accent)!important}
+.hero-actions .button-link{color:#fff!important}
+.stats-wrap,.hero-band{border-color:var(--dark-line)!important}
+.hero-metrics .metric{background:rgba(20,36,56,.6)!important;border:1px solid var(--dark-line)!important}
+.hero-metrics .metric b{color:var(--accent)!important}
+.hero-metrics .metric span{color:#cbdbea!important}
+
+/* 内容区：深底亮字 */
+.section,.tools-section,.stock-section,.showcase,.promise,.about,.quality,.checklist,.contact{
+  background:var(--bg)!important;
+  color:var(--ink)!important;
+}
+.section-heading h2,.section-heading h3,.about-intro h2,.quality-intro h2,
+.checklist-grid h2,.contact h2,.page-hero h1,.page-hero h2,
+.kicker,.kicker span{
+  color:var(--ink)!important;
+  text-shadow:none!important;
+}
+.section-heading p,.page-lead,.prose,.usecase-card p,.about p,.quality p,
+.section p,.section li,.checklist-grid p,.quick-answer p,.video-transcript .prose p{
+  color:var(--muted)!important;
+}
+.section-heading::before,.section-heading::after,.section-heading>div::before{
+  border-color:var(--accent)!important;
+  opacity:.65!important;
+}
+.video-transcript{background:var(--bg-soft)!important;border-color:var(--line)!important}
+.video-transcript summary{color:var(--accent)!important}
+.video-transcript .prose a{color:var(--accent)!important}
+
+/* 卡片：深蓝底 + 细亮边 */
+.link-card,.product-card,.quality-list li,.check,.cert-item,.usecase-card,
+.tool-card,.resource-cards,.resource-card,.calc-results>div,.datasheet-bar .ds-inner,
+.verify-card,.verify-grid>div,.spec-table,.partner-card,.scene-card,.faq-item,
+.application-card,.step-card,.product-dialog,.quote-step,.dialog-box{
+  background:var(--panel-solid)!important;
+  border:1px solid var(--line)!important;
+  box-shadow:var(--shadow-sm)!important;
+  color:var(--ink)!important;
+}
+.link-card h3,.product-card h3,.cert-item h3,.usecase-card h3,.tool-card h3,
+.resource-cards h3,.resource-card h3,.verify-card h3,.faq-item h3,
+.application-card h3,.step-card h3,.quote-step h3,.product-dialog h3,
+.card-title,.card h3{
+  color:var(--ink)!important;
+}
+.product-card p,.link-card p,.cert-item p,.tool-card p,.resource-card p,
+.usecase-card .usecase-tag,.cert-note,.tool-note,.ds-note{
+  color:var(--muted)!important;
+}
+.product-index{background:var(--accent)!important;color:#fff!important;box-shadow:none!important}
+.cat-arrow,.card-arrow,.link-arrow{color:var(--accent)!important}
+
+/* 表格：深蓝底亮边，表头亮蓝 */
+.spec-table,.spec-table th,.spec-table td,
+table,.table,table th,table td{
+  background:var(--panel-solid)!important;
+  border-color:var(--line)!important;
+  color:var(--ink)!important;
+}
+.spec-table th,table th{background:rgba(30,159,224,.12)!important;color:var(--accent)!important}
+.spec-table tr:nth-child(even) td,table tr:nth-child(even) td{background:rgba(255,255,255,.025)!important}
+.spec-table bdi{color:var(--ink)!important}
+
+/* 表单：深底亮字 */
+.field input,.field select,.field textarea,.file-field input[type="file"],
+.calc-fields input,.calc-meta input,.calc-meta select,.search input{
+  background:#0f2133!important;
+  border:1px solid var(--line)!important;
+  color:var(--ink)!important;
+}
+.field select option,.calc-meta select option{background:#0f2133!important;color:var(--ink)!important}
+.field label,.form-label,.calc-label{color:var(--ink-2)!important}
+.calc-tab{background:#132438!important;border-color:var(--line)!important;color:var(--ink-2)!important}
+.calc-tab.is-active{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.calc-results>div{background:var(--bg-soft)!important;border-color:var(--line)!important}
+.calc-results strong,.calc-results b{color:var(--accent)!important}
+.form-status.is-error{color:#ff8a8a!important}
+
+/* 按钮：亮蓝实心 + 白字 */
+.button,.button-primary,.button-link,.button:hover,.button-primary:hover,.button-link:hover{
+  background:var(--accent)!important;
+  color:#fff!important;
+  border:1px solid var(--accent)!important;
+  box-shadow:none!important;
+}
+.button-link.secondary,.button-secondary,.button-secondary:hover{
+  background:transparent!important;
+  color:var(--accent)!important;
+  border:1px solid var(--accent)!important;
+}
+.hero-actions .button-link.secondary,.hero-actions .button-secondary{
+  color:#fff!important;border-color:rgba(255,255,255,.55)!important;
+}
+
+/* 内页页头：深藏青 */
+.page-hero{background:var(--dark-2)!important;color:var(--ink)!important;border-bottom:1px solid var(--dark-line)!important}
+.page-hero h1,.page-hero h2{color:#fff!important}
+.page-hero .page-lead{color:#cbdbea!important}
+.page-hero a{color:var(--accent)!important}
+
+/* 页脚 */
+.site-footer{background:#071320!important;color:#cbdbea!important;border-top:1px solid var(--dark-line)!important}
+.footer-col h3,.footer-col-title,.footer-brand p,.site-footer .brand-word{color:#fff!important;-webkit-text-fill-color:#fff!important}
+.site-footer a,.footer-col a{color:#cbdbea!important}
+.site-footer a:hover{color:var(--accent)!important}
+
+/* FAQ / 应用 / 加工等细节 */
+.faq-item summary,.faq-q{color:var(--ink)!important}
+.faq-a{color:var(--muted)!important}
+.checklist-grid li,.verify-grid li{color:var(--ink-2)!important}
+.check::before,.checklist-grid li::before{color:var(--accent)!important}
+.scene-label{color:#fff!important;text-shadow:0 1px 8px rgba(0,0,0,.75)!important}
+.app-card .app-text{color:#fff!important}
+.dialog-close:hover{background:var(--accent)!important;color:#fff!important}
+
+/* 联系区 */
+.contact-mail,.contact-wa{color:var(--accent)!important}
+.contact p{color:var(--muted)!important}
+
+/* 保持 WhatsApp 品牌色 */
+.wa-float{background:#25d366!important}
+
+/* 移动端菜单 */
+@media(max-width:900px){
+  .nav-links{background:#0b1726!important;border-top:1px solid var(--line)!important}
+  .nav-links>a{color:var(--ink)!important}
+}
+
+/* REF DARK THEME PATCH 2 — 库存卡/区块尾/清单残留白底 */
+.stock-card,.stock-foot,.section-foot,.contact-card,.cta-band,.inquiry-form,.dialog,
+.checklist-items li,.about-grid li,.promise-grid>div,.quality-list li{
+  background:var(--panel-solid)!important;
+  border:1px solid var(--line)!important;
+  box-shadow:var(--shadow-sm)!important;
+  color:var(--ink)!important;
+}
+.stock-card h3,.section-foot h3,.contact-card h3,.stock-foot strong{color:var(--ink)!important}
+.stock-card p,.stock-foot p,.section-foot p,.contact-card p{color:var(--muted)!important}
+.stock-card img{background:var(--bg-soft)!important}
+
+/* REF HOME LAYOUT 20261206 */
+.hero-scenes{background:var(--bg-soft)!important;padding:58px 0 66px!important}
+.ref-entry{padding-top:58px;padding-bottom:58px}
+.ref-entry .section-heading{margin-bottom:26px}
+.ref-chip-grid{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.ref-chip{display:inline-flex;align-items:center;justify-content:center;min-width:88px;padding:9px 16px;
+  border:1px solid var(--line)!important;border-radius:8px;background:var(--panel-solid)!important;
+  color:var(--accent)!important;font-family:var(--mono);font-size:.95rem;font-weight:700}
+.ref-service-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 22px;padding:0}
+.ref-service-grid li{display:flex;align-items:center;gap:10px;padding:14px 16px;border:1px solid var(--line)!important;
+  border-radius:9px;background:var(--panel-solid)!important;color:var(--ink-2)!important;font-size:.9rem;line-height:1.4}
+.ref-service-grid li::before{content:"";flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:var(--accent)!important}
+.ref-entry .section-foot{margin-top:0}
+@media(max-width:900px){.ref-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ref-service-grid{grid-template-columns:1fr}}
