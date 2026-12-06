@@ -1332,3 +1332,12 @@ table,.table,table th,table td{
 .stock-meta{margin-top:auto!important;padding-top:12px!important;border-top:1px solid var(--line)!important}
 .stock-badge{align-self:flex-start!important}
 .stock-card h3{align-self:stretch!important}
+
+/* ORIGIN GAP 20261206 */
+.origin-statement{padding-bottom:20px!important}
+.origin-statement + .products{padding-top:24px!important}
+.origin-statement + .products .section-heading{margin-bottom:20px!important}
+@media(max-width:700px){
+  .origin-statement{padding-bottom:18px!important}
+  .origin-statement + .products{padding-top:20px!important}
+}
