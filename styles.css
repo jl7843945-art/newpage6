@@ -1095,3 +1095,6 @@ h1,h2,h3{color:var(--ink)!important}
 .scene-card>a{display:block;position:relative;z-index:3;height:100%;color:inherit;text-decoration:none}
 .scene-card>a:focus-visible{outline:2px solid #7fc4ff;outline-offset:-3px}
 .hero-band{margin-top:22px!important}
+
+/* PRODUCT INTRO FONT 20261206 */
+.section-heading p[data-i18n="products.intro"]{font-size:1.125rem!important;line-height:1.6!important;max-width:560px!important}
