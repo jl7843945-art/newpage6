@@ -1324,3 +1324,11 @@ table,.table,table th,table td{
 .origin-statement-links a{color:var(--accent)!important;text-decoration:underline!important;text-underline-offset:4px}
 .origin-statement-links span{color:var(--muted)!important;margin:0 8px}
 @media(max-width:700px){.origin-statement{padding:64px 20px 56px!important}.origin-statement-lead,.origin-statement-body{font-size:1rem!important}}
+
+
+/* STOCK META ALIGN 20261206 — 横线统一落在卡片底部 */
+.stock-card{display:flex!important;flex-direction:column!important}
+.stock-card p{flex:1 1 auto!important;align-self:stretch!important}
+.stock-meta{margin-top:auto!important;padding-top:12px!important;border-top:1px solid var(--line)!important}
+.stock-badge{align-self:flex-start!important}
+.stock-card h3{align-self:stretch!important}
