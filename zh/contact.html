@@ -16,7 +16,7 @@
   <link rel="alternate" hreflang="ko" href="https://www.alloyti.com/ko/contact">
   <link rel="alternate" hreflang="x-default" href="https://www.alloyti.com/contact">
   <link rel="icon" type="image/png" href="/assets/favicon-64.png">
-  <link rel="stylesheet" href="/styles.min.css?v=20261206q">
+  <link rel="stylesheet" href="/styles.min.css?v=20261208d">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:site_name" content="ALLOYTI">
@@ -229,6 +229,12 @@
                 </select>
               </label>
               <label class="field"><span data-i18n="s069">牌号</span><input type="text" name="grade" maxlength="200" placeholder="Gr.2 / Gr.5 / Gr.7"></label>
+<!-- TECH SERVICES HOME+FORM 20261208 -->
+              <fieldset class="field field-wide tech-support">
+                <legend>需要技术支持</legend>
+                <p class="field-hint">可多选</p>
+                <div class="tech-options"><label class="check"><input type="checkbox" name="grade_check" value="1"> <span>牌号确认</span></label><label class="check"><input type="checkbox" name="standard_check" value="1"> <span>标准对照</span></label><label class="check"><input type="checkbox" name="drawing_review" value="1"> <span>图纸评估</span></label><label class="check"><input type="checkbox" name="sample_check" value="1"> <span>样品协调</span></label></div>
+              </fieldset>
               <label class="field field-wide"><span data-i18n="s070">尺寸、数量与公差</span><textarea name="spec" rows="3" maxlength="2000"></textarea></label>
               <label class="field field-wide"><span data-i18n="s071">目的地与目标交期</span><input type="text" name="dest" maxlength="300"></label>
               <label class="field field-wide"><span data-i18n="s072">工况条件与文件要求</span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
@@ -292,6 +298,7 @@
         <a href="/zh/quality" data-i18n="nav.quality">质量与服务</a>
         <a href="/zh/faq" data-i18n="nav.faq">常见问题</a>
         <a href="/zh/resources" data-i18n="s453">技术资料</a>
+        <a href="/zh/technical-services">技术服务</a>
         <a href="/zh/applications" data-i18n="s584">应用领域</a>
         <a href="/zh/#showcase" data-i18n="nav.showcase">合作工厂</a>
       </nav>
@@ -312,8 +319,8 @@
     </div>
   </footer>
 
-    <script src="/app.min.js?v=20261206q"></script>
-  <script src="/chat.20261206q.min.js?v=20261206q"></script><div id="acChat" style="bottom: 84px; right: 18px; left: auto;"><style>#acChat{position:fixed;z-index:70;display:flex;flex-direction:column;align-items:flex-end;font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0d1b24}
+    <script src="/app.min.js?v=20261208d"></script>
+  <script src="/chat.20261208d.min.js?v=20261208d"></script><div id="acChat" style="bottom: 84px; right: 18px; left: auto;"><style>#acChat{position:fixed;z-index:70;display:flex;flex-direction:column;align-items:flex-end;font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0d1b24}
 #acChat.ac-rtl{align-items:flex-start}
 #acFab{width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;background:#0a6c7d;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(6,20,42,.28);transition:transform .18s ease,box-shadow .18s ease}
 #acFab:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(6,20,42,.34)}

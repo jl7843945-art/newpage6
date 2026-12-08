@@ -772,6 +772,11 @@ form: { title: "Anfrage senden", note: "Bitte zuerst die mit * markierten Felder
         "Size / quantity / tolerance: " + val("spec"),
         "Destination & target lead time: " + val("dest"),
         "Service conditions & documents: " + val("message"),
+        "Technical support: " +
+          [inqForm.elements.grade_check, inqForm.elements.standard_check,
+           inqForm.elements.drawing_review, inqForm.elements.sample_check]
+            .filter(function (e) { return e && e.checked; })
+            .map(function (e) { return e.value; }).join(", "),
         "Page language: " + lang
       ];
       if (fileName) lines.push("Drawing to attach: " + fileName + " " + msg.fileNote);

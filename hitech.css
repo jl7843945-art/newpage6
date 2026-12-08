@@ -968,3 +968,20 @@ table,.table,table th,table td{
   .hero-scenes .scene-label{font-size:.62rem!important;padding:8px 10px 9px!important}
   .hero-scenes .scene-card::after{top:8px;right:8px;width:10px;height:10px!important}
 }
+
+/* TECH SERVICES FORM 20261208 */
+.tech-support{border:1px solid var(--line)!important;border-radius:12px!important;padding:14px 16px!important;margin:0!important}
+.tech-support legend{font-size:.9rem!important;font-weight:600!important;padding:0 6px!important;color:var(--ink)!important}
+.tech-support .field-hint{font-size:.8rem!important;color:var(--muted)!important;margin:2px 0 10px!important}
+.tech-options{display:flex!important;flex-wrap:wrap!important;gap:10px 18px!important}
+.tech-options .check{display:inline-flex!important;align-items:center!important;gap:6px!important;margin:0!important;font-size:.88rem!important}
+.tech-options .check input{width:auto!important;margin:0!important}
+.button-ghost{background:transparent!important;border:1px solid var(--line)!important;color:var(--ink)!important}
+
+/* TECH SERVICES VISUAL CHECK 20261208 */
+.section-foot .button-link{padding:10px 16px!important;border-radius:8px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+@media(min-width:901px){
+  .site-header .nav-links{gap:16px!important}
+  .site-header .nav-links>a{font-size:.82rem!important;white-space:nowrap!important}
+  .site-header .nav-links a.nav-contact{font-size:.82rem!important;white-space:nowrap!important}
+}

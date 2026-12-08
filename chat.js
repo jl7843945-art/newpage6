@@ -287,6 +287,9 @@
     return n;
   }
 
+  var staleHost = document.getElementById("acChat");
+  if (staleHost && staleHost.parentNode) staleHost.parentNode.removeChild(staleHost);
+
   var host = el("div", isRTL ? "ac-rtl" : "");
   host.id = "acChat";
   var style = document.createElement("style");
@@ -479,4 +482,13 @@
 
   addMsg(t.welcome, "bot");
   showQuick();
+
+  // Static language pages may contain a pre-rendered chat host after this script tag.
+  // Keep the first live widget and remove any later duplicated host.
+  setTimeout(function () {
+    var hosts = document.querySelectorAll("#acChat");
+    for (var i = 1; i < hosts.length; i++) {
+      if (hosts[i].parentNode) hosts[i].parentNode.removeChild(hosts[i]);
+    }
+  }, 0);
 })();

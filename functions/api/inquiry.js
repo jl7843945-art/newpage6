@@ -50,6 +50,10 @@ const FIELD_LABELS = {
   spec: "Size, quantity and tolerance",
   dest: "Destination & target lead time",
   message: "Service conditions & document requirements",
+  grade_check: "Technical support - grade confirmation",
+  standard_check: "Technical support - standard cross-reference",
+  drawing_review: "Technical support - drawing review",
+  sample_check: "Technical support - sample coordination",
 };
 
 export async function onRequestPost(context) {
