@@ -45,7 +45,7 @@
       promise: { titleA: "从材料确认到出货文件，", titleB: "每一步", titleC: "都清晰可核对。", p1: "我们从牌号、规格和执行标准开始确认，并将检测资料与订单逐项对应，让跨境采购过程更清楚、更容易跟进。", p2: "基于实际可确认的供应方案、明确的文件要求和及时沟通，为客户提供持续的工业材料采购支持。", link: "了解订单服务" },
       showcase: { title: "合作工厂实拍", intro: "从校直、车削到检测与仓储，记录钛材加工与交付各环节的真实现场。", note: "以上图片为我们合作的工厂与仓储现场实拍。", items: {
         straighten: { title: "管棒校直", desc: "校直设备现场作业，保证棒材与管材直线度符合交付公差。" },
-        discs: { title: "钛管生产线", desc: "钛管在合作工厂产线上整理、成束，转入后续检验与包装。" },
+        discs: { title: "钛管生产线", desc: "钛管在产线上整理、成束，转入后续检验与包装。" },
         inspect: { title: "尺寸检测", desc: "管棒逐支测量直径与公差，出货前逐项核对。" },
         lathe: { title: "车削加工", desc: "按图纸车加工棒材与锻件，表面光洁度与公差可控。" },
         heat: { title: "热处理设备", desc: "加热与处理产线，保障材料组织与性能状态。" },
@@ -86,7 +86,7 @@ form: { title: "发送询价需求", note: "先填写带 * 的必填项即可，
       promise: { titleA: "소재 확인부터 선적 서류까지, ", titleB: "모든 단계", titleC: "를 검증할 수 있습니다.", p1: "등급, 치수, 적용 규격에서 시작해 시험 기록을 주문 항목과 하나씩 대조합니다. 그래서 해외 구매 과정이 명확하고 따라가기 쉽습니다.", p2: "실제로 확정 가능한 공급 옵션, 명확한 서류 요구사항, 적시 소통을 바탕으로 산업 소재 소싱을 지속적으로 지원합니다.", link: "주문 서비스 안내" },
       showcase: { title: "협력 제강소 현장", intro: "교정, 선삭부터 검사와 창고 보관까지, 티타늄 가공과 납품의 각 단계를 실제 현장으로 기록했습니다.", note: "위 사진은 당사가 협력하는 제강소와 창고에서 촬영한 것입니다.", items: {
         straighten: { title: "봉·관 교정", desc: "교정 설비로 봉재와 관재의 직선도를 납품 공차에 맞춥니다." },
-        discs: { title: "튜브 생산 라인", desc: "티타늄 튜브를 협력 공장 생산 라인에서 정리하고 묶어 후속 검사·포장으로 넘깁니다." },
+        discs: { title: "튜브 생산 라인", desc: "티타늄 튜브를 생산 라인에서 정리하고 묶어 후속 검사·포장으로 넘깁니다." },
         inspect: { title: "치수 검사", desc: "봉재와 관재를 개별 측정하여 출하 전 항목별로 확인합니다." },
         lathe: { title: "선삭 가공", desc: "도면에 따라 봉재와 단조품을 선삭하며 표면 조도와 공차를 관리합니다." },
         heat: { title: "열처리 설비", desc: "가열 및 열처리 라인으로 소재 조직과 성능 상태를 확보합니다." },
@@ -127,7 +127,7 @@ form: { title: "문의 보내기", note: "필수 항목(*)만 작성해 주세�
       promise: { titleA: "From material confirmation to shipping documents, ", titleB: "every step", titleC: " is verifiable.", p1: "We start from grade, dimensions and applicable standards, matching test records item by item with your order — making cross-border purchasing clearer and easier to follow.", p2: "With supply options you can actually confirm, clear document requirements and timely communication, we provide ongoing industrial material sourcing support.", link: "About our order service" },
       showcase: { title: "Partner Mills We Work With", intro: "From straightening and turning to inspection and warehousing — real shots of each stage of titanium processing and delivery.", note: "Photos above are taken at the mills and warehouses we work with.", items: {
         straighten: { title: "Bar & Tube Straightening", desc: "Straightening line keeps straightness within delivery tolerances." },
-        discs: { title: "Tube Production Line", desc: "Titanium tubes are sorted and bundled on the production line at the partner mill." },
+        discs: { title: "Tube Production Line", desc: "Titanium tubes are sorted and bundled on the production line." },
         inspect: { title: "Dimensional Inspection", desc: "Each bar and tube measured for diameter and tolerance before shipment." },
         lathe: { title: "Turning & Machining", desc: "Lathe machining of bars and forgings to drawing, with controlled finish and tolerance." },
         heat: { title: "Heat Treatment", desc: "Heating and treatment lines ensure the required microstructure and delivery condition." },
@@ -168,7 +168,7 @@ form: { title: "Send an enquiry", note: "Fill in the essentials marked with * �
       promise: { titleA: "من تأكيد المادة إلى مستندات الشحن، ", titleB: "كل خطوة", titleC: " قابلة للتحقق بوضوح.", p1: "نبدأ من الدرجة والأبعاد والمعايير المطبقة، ونطابق سجلات الفحص بندًا بندًا مع طلبك — ليكون الشراء للخليج والشرق الأوسط أوضح وأسهل متابعة.", p2: "من خلال خيارات توريد قابلة للتأكيد فعليًا، ومتطلبات مستندات واضحة، وتواصل في الوقت المناسب، نوفر دعمًا مستمرًا لتوريد المواد الصناعية.", link: "اعرف المزيد عن خدمة الطلبات" },
       showcase: { title: "صور من المصانع الشريكة", intro: "من التقويم والخراطة إلى الفحص والتخزين — صور حقيقية لمراحل معالجة التيتانيوم وتسليمه.", note: "الصور أعلاه ملتقطة في المصانع والصوامع التي نتعامل معها.", items: {
         straighten: { title: "تقويم القضبان والأنابيب", desc: "خط تقويم يحافظ على الاستقامة ضمن حدود التفاوت المطلوبة للتسليم." },
-        discs: { title: "خط إنتاج الأنابيب", desc: "تُفرَز أنابيب التيتانيوم وتُجمَّع في حزم على خط الإنتاج لدى المصنع الشريك قبل الفحص والتعبئة." },
+        discs: { title: "خط إنتاج الأنابيب", desc: "تُفرَز أنابيب التيتانيوم وتُجمَّع في حزم على خط الإنتاج قبل الفحص والتعبئة." },
         inspect: { title: "فحص الأبعاد", desc: "قياس كل قضيب وأنبوب للقطر والتفاوت قبل الشحن." },
         lathe: { title: "الخراطة والتشغيل", desc: "تشغيل القضبان والمطروقات وفق الرسومات بسطح وتفاوت مضبوطين." },
         heat: { title: "المعالجة الحرارية", desc: "خطوط التسخين والمعالجة تضمن البنية والأداء المطلوبين للمادة." },
@@ -209,7 +209,7 @@ form: { title: "إرسال طلب عرض سعر", note: "املأ الحقول �
       promise: { titleA: "От подтверждения материала до отгрузочных документов — ", titleB: "каждый шаг", titleC: " прозрачен и проверяем.", p1: "Мы начинаем с марки, размеров и применимых стандартов и сопоставляем протоколы испытаний с заказом по пунктам — трансграничные закупки становятся прозрачнее и легче в сопровождении.", p2: "Подтверждаемые варианты поставки, чёткие требования к документам и своевременная коммуникация — постоянная поддержка промышленных закупок.", link: "Подробнее об обслуживании заказов" },
       showcase: { title: "Фото партнёрских заводов", intro: "От правки и токарной обработки до контроля и хранения — реальные фото этапов обработки и поставки титана.", note: "Фото сделаны на заводах-партнёрах и их складах.", items: {
         straighten: { title: "Правка прутков и труб", desc: "Линия правки обеспечивает прямолинейность в пределах допусков поставки." },
-        discs: { title: "Линия производства труб", desc: "Титановые трубы сортируют и связывают в пучки на производственной линии завода-партнёра перед контролем и упаковкой." },
+        discs: { title: "Линия производства труб", desc: "Титановые трубы сортируют и связывают в пучки на производственной линии перед контролем и упаковкой." },
         inspect: { title: "Контроль размеров", desc: "Каждый пруток и труба измеряются по диаметру и допускам перед отгрузкой." },
         lathe: { title: "Токарная обработка", desc: "Обработка прутков и поковок по чертежам с контролем чистоты и допусков." },
         heat: { title: "Термообработка", desc: "Линии нагрева и обработки обеспечивают требуемую структуру и свойства материала." },
@@ -250,7 +250,7 @@ form: { title: "Отправить запрос", note: "Заполните по
       promise: { titleA: "Von der Materialbestätigung bis zu den Versandunterlagen ist ", titleB: "jeder Schritt", titleC: " nachvollziehbar.", p1: "Wir beginnen mit Güte, Maßen und anwendbaren Normen und ordnen Prüfunterlagen Posten für Posten Ihrer Bestellung zu — grenzüberschreitender Einkauf wird klarer und leichter nachverfolgbar.", p2: "Mit tatsächlich bestätigbaren Beschaffungsoptionen, klaren Dokumentanforderungen und zeitnaher Kommunikation unterstützen wir Ihren Materialeinkauf laufend.", link: "Mehr zum Bestellservice" },
       showcase: { title: "Einblicke in Partnerwerke", intro: "Von Richt- und Drehbearbeitung bis Prüfung und Lager — echte Aufnahmen aller Schritte der Titanverarbeitung und Lieferung.", note: "Die obigen Fotos entstanden an den Werken und Lagern unserer Partner.", items: {
         straighten: { title: "Richten von Stangen & Rohren", desc: "Richtlinie hält die Geradheit innerhalb der Liefertoleranzen." },
-        discs: { title: "Rohrfertigungslinie", desc: "Titanrohre werden in der Fertigungslinie des Partnerwerks sortiert, gebündelt und anschließend geprüft und verpackt." },
+        discs: { title: "Rohrfertigungslinie", desc: "Titanrohre werden in der Fertigungslinie sortiert, gebündelt und anschließend geprüft und verpackt." },
         inspect: { title: "Maßprüfung", desc: "Jede Stange und jedes Rohr wird vor dem Versand auf Durchmesser und Toleranz geprüft." },
         lathe: { title: "Drehbearbeitung", desc: "Drehen von Stangen und Schmiedeteilen nach Zeichnung mit kontrollierter Oberfläche und Toleranz." },
         heat: { title: "Wärmebehandlung", desc: "Heiz- und Behandlungslinien sichern das erforderliche Gefüge und den Lieferzustand." },
