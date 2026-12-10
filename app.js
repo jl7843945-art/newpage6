@@ -887,6 +887,22 @@ form: { title: "Anfrage senden", note: "Bitte zuerst die mit * markierten Felder
       }
 
       if (sent) {
+        // GA4 转化：仅在实际发送成功时上报，带产品线/牌号/图纸/技术服务维度
+        try {
+          if (window.ga4Track) {
+            var techSel = [inqForm.elements.grade_check, inqForm.elements.standard_check,
+              inqForm.elements.drawing_review, inqForm.elements.sample_check]
+              .filter(function (e) { return e && e.checked; })
+              .map(function (e) { return e.value; }).join(",");
+            window.ga4Track("form_submit", {
+              product_line: val("product") || "general",
+              grade: val("grade") || "",
+              has_drawing: hasFile ? "yes" : "no",
+              tech_options: techSel || "none",
+              method: "pages_function"
+            });
+          }
+        } catch (e) {}
         if (formStatus) { formStatus.className = "form-status is-ok"; formStatus.textContent = msg.ok; }
         inqForm.reset();
         stampForm();

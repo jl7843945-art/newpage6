@@ -1187,7 +1187,8 @@ body{background-image:none!important}
 .link-card,.product-card,.quality-list li,.check,.cert-item,.usecase-card,
 .tool-card,.resource-cards,.resource-card,.calc-results>div,.datasheet-bar .ds-inner,
 .verify-card,.verify-grid>div,.spec-table,.partner-card,.scene-card,.faq-item,
-.application-card,.step-card,.product-dialog,.quote-step,.dialog-box{
+.application-card,.step-card,.product-dialog,.quote-step,.dialog-box,
+.related-card{
   background:var(--panel-solid)!important;
   border:1px solid var(--line)!important;
   box-shadow:var(--shadow-sm)!important;
@@ -1196,11 +1197,11 @@ body{background-image:none!important}
 .link-card h3,.product-card h3,.cert-item h3,.usecase-card h3,.tool-card h3,
 .resource-cards h3,.resource-card h3,.verify-card h3,.faq-item h3,
 .application-card h3,.step-card h3,.quote-step h3,.product-dialog h3,
-.card-title,.card h3{
+.card-title,.card h3,.related-body h3{
   color:var(--ink)!important;
 }
 .product-card p,.link-card p,.cert-item p,.tool-card p,.resource-card p,
-.usecase-card .usecase-tag,.cert-note,.tool-note,.ds-note{
+.usecase-card .usecase-tag,.cert-note,.tool-note,.ds-note,.related-body p{
   color:var(--muted)!important;
 }
 .product-index{background:var(--accent)!important;color:#fff!important;box-shadow:none!important}
