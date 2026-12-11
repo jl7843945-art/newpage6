@@ -280,42 +280,42 @@ form: { title: "Anfrage senden", note: "Bitte zuerst die mit * markierten Felder
 
   /* ================= 语言无关数据（文本走 I18N） ================= */
   const PRODUCTS = [
-    { key: "sheet", index: "01 / 06", img: "assets/titanium-plate-astm-b265.webp", w: 900, h: 900, tags: ["Gr.1", "Gr.2", "Gr.5"],
+    { key: "sheet", index: "01 / 06", img: "assets/titanium-plate-astm-b265.webp", w: 1536, h: 1024, tags: ["Gr.1", "Gr.2", "Gr.5"],
       specs: [
         { label: "grade", v: "Gr.1 / Gr.2 / Gr.5" },
         { label: "standard", v: "ASTM B265" },
         { label: "form", v: { zh: "板材 / 卷板 / 定尺剪切", en: "Sheet / Coil / Cut-to-size", ar: "ألواح / لفائف / قص بالمقاس", ru: "Листы / рулоны / резка в размер", de: "Blech / Coil / Zuschnitt" } },
         { label: "use", v: { zh: "容器、管板、衬里、结构件", en: "Vessels, tube sheets, linings, structural parts", ar: "أوعية، ألواح أنابيب، تبطين، أجزاء إنشائية", ru: "Сосуды, трубные решётки, футеровка, несущие детали", de: "Behälter, Rohrböden, Auskleidungen, Konstruktionsteile" } }
       ] },
-    { key: "bar", index: "02 / 06", img: "assets/titanium-bar-astm-b348.webp", w: 497, h: 439, tags: ["Gr.2", "Gr.5", "Gr.7"],
+    { key: "bar", index: "02 / 06", img: "assets/titanium-bar-astm-b348.webp", w: 1536, h: 1024, tags: ["Gr.2", "Gr.5", "Gr.7"],
       specs: [
         { label: "grade", v: "Gr.2 / Gr.5 / Gr.7" },
         { label: "standard", v: "ASTM B348" },
         { label: "form", v: { zh: "圆棒 / 定尺 / 车光", en: "Round bar / Cut length / Peeled", ar: "قضبان مستديرة / أطوال مقطوعة / مصقولة", ru: "Пруток / мерная длина / обточка", de: "Rundstange / Zuschnitt / abgestreift" } },
         { label: "use", v: { zh: "轴类、机加工件、连接件", en: "Shafts, machined parts, connectors", ar: "أعمدة، أجزاء مشغولة، وصلات", ru: "Валы, обработанные детали, соединители", de: "Wellen, Drehteile, Verbinder" } }
       ] },
-    { key: "tube", index: "03 / 06", img: "assets/titanium-fittings-astm-b363.webp", w: 1200, h: 726, tags: ["Gr.1", "Gr.2", "Gr.7"],
+    { key: "tube", index: "03 / 06", img: "assets/titanium-fittings-astm-b363.webp", w: 1536, h: 1024, tags: ["Gr.1", "Gr.2", "Gr.7"],
       specs: [
         { label: "grade", v: "Gr.1 / Gr.2 / Gr.7" },
         { label: "standard", v: "ASTM B338 / B861 / B862" },
         { label: "form", v: { zh: "无缝 / 焊接 / 定尺", en: "Seamless / Welded / Cut length", ar: "بدون درزة / ملحوم / بالمقاس", ru: "Бесшовные / сварные / мерные", de: "Nahtlos / geschweißt / Längen" } },
         { label: "use", v: { zh: "换热器、冷凝器、工艺管道", en: "Heat exchangers, condensers, process piping", ar: "مبادلات حرارية، مكثفات، أنابيب عمليات", ru: "Теплообменники, конденсаторы, технологические трубопроводы", de: "Wärmeübertrager, Kondensatoren, Prozessleitungen" } }
       ] },
-    { key: "fasteners", index: "04 / 06", img: "assets/titanium-fasteners-din-iso.webp", w: 1400, h: 471, tags: ["Gr.2", "Gr.5"],
+    { key: "fasteners", index: "04 / 06", img: "assets/titanium-fasteners-din-iso.webp", w: 1536, h: 1024, tags: ["Gr.2", "Gr.5"],
       specs: [
         { label: "grade", v: "Gr.2 / Gr.5" },
         { label: "standard", v: "DIN / ISO / ASME" },
         { label: "form", v: { zh: "螺栓 / 螺母 / 螺钉 / 垫圈", en: "Bolts / Nuts / Screws / Washers", ar: "براغٍ / صواميل / براغي ملولبة / حلقات", ru: "Болты / гайки / винты / шайбы", de: "Schrauben / Muttern / Schrauben / Scheiben" } },
         { label: "use", v: { zh: "设备连接、海洋工程、轻量化装配", en: "Equipment joints, marine, lightweight assembly", ar: "وصلات معدات، أعمال بحرية، تجميع خفيف", ru: "Соединения оборудования, морские сооружения, лёгкие сборки", de: "Anlagenverbindungen, Meerestechnik, Leichtbau" } }
       ] },
-    { key: "daily", index: "05 / 06", img: "assets/titanium-daily-bottle.webp", w: 1024, h: 900, tags: ["Gr.1", "Gr.2"],
+    { key: "daily", index: "05 / 06", img: "assets/titanium-daily-bottle.webp", w: 1536, h: 1024, tags: ["Gr.1", "Gr.2"],
       specs: [
         { label: "grade", v: "Gr.1 / Gr.2" },
         { label: "standard", v: "ASTM B265 / B348 (base material)" },
         { label: "form", v: { zh: "水杯 / 餐具 / 锅具", en: "Bottles / Cutlery / Cookware", ar: "قوارير / أدوات مائدة / أوانٍ", ru: "Бутылки / приборы / посуда", de: "Flaschen / Besteck / Kochgeschirr" } },
         { label: "use", v: { zh: "日常轻量耐蚀用品", en: "Lightweight corrosion-resistant everyday use", ar: "استخدام يومي خفيف ومقاوم للتآكل", ru: "Лёгкие коррозионностойкие изделия для быта", de: "Leichte korrosionsbeständige Alltagsprodukte" } }
       ] },
-    { key: "forgings", index: "06 / 06", img: "assets/titanium-forgings-astm-b381.webp", w: 900, h: 900, tags: ["TC4", "TA15"],
+    { key: "forgings", index: "06 / 06", img: "assets/titanium-forgings-astm-b381.webp", w: 1536, h: 1024, tags: ["TC4", "TA15"],
       specs: [
         { label: "grade", v: "TC4 / TA15 / TC11" },
         { label: "standard", v: "ASTM B381" },
