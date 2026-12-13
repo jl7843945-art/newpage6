@@ -1,3 +1,30 @@
+# ALLOYTI robots.txt — GEO 2026-12-13
+# 规则说明：同一规则块内多个 User-agent 表示共享该块；机器人只会匹配"最具体"的一个块，
+# 不会继承 * 块的规则。因此检索/训练类均显式写出 Allow 与 Disallow，保持与 * 一致。
+
+# 检索类爬虫：决定 AI 能否在回答前实时检索并引用本站 —— 必须放行
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /lead/
+
+# 训练类爬虫：决定模型长期记忆（品牌先验）。当前放行；
+# 若日后要禁止训练但保留检索，把本块的 Allow: / 改成 Disallow: / 即可，不影响检索类。
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Allow: /
+Disallow: /lead/
+
+# 其余爬虫（含 Googlebot / Bingbot）：维持原规则
 User-agent: *
 Allow: /
 Disallow: /lead/
