@@ -1375,3 +1375,27 @@ table,.table,table th,table td{
   .site-header .nav-links>a{font-size:.82rem!important;white-space:nowrap!important}
   .site-header .nav-links a.nav-contact{font-size:.82rem!important;white-space:nowrap!important}
 }
+
+
+/* === HERO GLOBAL SUPPLY BACKGROUND 20261215 === */
+.hero{
+  background-image:linear-gradient(90deg,rgba(6,20,42,.95) 0%,rgba(6,20,42,.88) 30%,rgba(6,20,42,.55) 60%,rgba(6,20,42,.26) 100%),url("/assets/hero-global-supply.webp")!important;
+  background-size:cover!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important
+}
+[dir="rtl"] .hero{
+  background-image:linear-gradient(270deg,rgba(6,20,42,.95) 0%,rgba(6,20,42,.88) 30%,rgba(6,20,42,.55) 60%,rgba(6,20,42,.26) 100%),url("/assets/hero-global-supply.webp")!important
+}
+.hero-media{display:none!important}
+@media(max-width:700px){
+  .hero{
+    background-image:linear-gradient(90deg,rgba(6,20,42,.94),rgba(6,20,42,.74)),url("/assets/hero-global-supply.webp")!important;
+    background-position:62% center!important
+  }
+  [dir="rtl"] .hero{
+    background-image:linear-gradient(270deg,rgba(6,20,42,.94),rgba(6,20,42,.74)),url("/assets/hero-global-supply.webp")!important;
+    background-position:38% center!important
+  }
+}
+/* === END HERO GLOBAL SUPPLY BACKGROUND 20261215 === */
