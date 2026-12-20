@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- 语言由 URL 决定：英文在根路径，其余语言是 /zh/ /ar/ /ru/ /de 独立静态页。
+       旧链接 /path?lang=zh 在这里直接跳转到对应语言页，避免 ?lang= 变体被重复收录。 -->
+  <script>
+  (function () {
+    var h = document.documentElement;
+    if (h.getAttribute("data-static-lang")) return;
+    if (/[?&]gen=1/.test(location.search)) {
+      // 构建期渲染译文：临时加载对应语言包，供生成静态语言页使用
+      var g = new URLSearchParams(location.search).get("lang");
+      if (g && /^(zh|ko|ar|ru|de)$/.test(g)) document.write('<script src="/i18n/' + g + '.js?v=20261202a"><\/script>');
+      return;
+    }
+    try {
+      var q = new URLSearchParams(location.search).get("lang");
+      if (q && /^(zh|ko|ar|ru|de)$/.test(q)) {
+        location.replace("/" + q + (location.pathname === "/" ? "/" : location.pathname));
+      }
+    } catch (e) {}
+  })();
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titanium Grades and UNS Numbers Guide: Classification, Composition, Properties and Applications | ALLOYTI</title>
+  <meta name="description" content="A complete reference to commercially pure titanium, Pd/Ru-modified grades, common ASTM grades and specialised alloys including Ti-6Al-6V-2Sn (R56620) and Ti-6Al-2Sn-4Zr-6Mo (R56260), with selection and purchasing guidance.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A1A3A">
+  <link rel="canonical" href="https://www.alloyti.com/titanium-uns-grades-guide">
+  <link rel="alternate" hreflang="en" href="https://www.alloyti.com/titanium-uns-grades-guide">
+  <link rel="alternate" hreflang="zh" href="https://www.alloyti.com/zh/titanium-uns-grades-guide">
+  <link rel="alternate" hreflang="ar" href="https://www.alloyti.com/ar/titanium-uns-grades-guide">
+  <link rel="alternate" hreflang="ru" href="https://www.alloyti.com/ru/titanium-uns-grades-guide">
+  <link rel="alternate" hreflang="de" href="https://www.alloyti.com/de/titanium-uns-grades-guide">
+  <link rel="alternate" hreflang="ko" href="https://www.alloyti.com/ko/titanium-uns-grades-guide">
+  <link rel="alternate" hreflang="x-default" href="https://www.alloyti.com/titanium-uns-grades-guide">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="stylesheet" href="styles.min.css?v=20261217b">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="ALLOYTI">
+  <meta property="og:title" content="Titanium Grades and UNS Numbers Guide: Classification, Composition, Properties and Applications | ALLOYTI">
+  <meta property="og:description" content="A complete reference to commercially pure titanium, Pd/Ru-modified grades, common ASTM grades and specialised alloys including Ti-6Al-6V-2Sn (R56620) and Ti-6Al-2Sn-4Zr-6Mo (R56260), with selection and purchasing guidance.">
+  <meta property="og:url" content="https://www.alloyti.com/titanium-uns-grades-guide">
+  <meta property="og:image" content="https://www.alloyti.com/assets/article-uns-grades-hero.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Titanium mill products for industrial supply">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Titanium Grades and UNS Numbers Guide: Classification, Composition, Properties and Applications | ALLOYTI">
+  <meta name="twitter:description" content="A complete reference to commercially pure titanium, Pd/Ru-modified grades, common ASTM grades and specialised alloys including Ti-6Al-6V-2Sn (R56620) and Ti-6Al-2Sn-4Zr-6Mo (R56260), with selection and purchasing guidance.">
+  <meta name="twitter:image" content="https://www.alloyti.com/assets/article-uns-grades-hero.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.alloyti.com/#organization",
+      "name": "ALLOYTI",
+      "url": "https://www.alloyti.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/144237828/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alloyti.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical library",
+          "item": "https://www.alloyti.com/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Grades & UNS numbers",
+          "item": "https://www.alloyti.com/titanium-uns-grades-guide"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Titanium Grades and UNS Numbers Guide: Complete Classification, Chemical Composition, Properties and Applications",
+      "description": "A complete reference to commercially pure titanium, Pd/Ru-modified grades, common ASTM grades and specialised alloys including Ti-6Al-6V-2Sn (R56620) and Ti-6Al-2Sn-4Zr-6Mo (R56260), with selection and purchasing guidance.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "lastReviewed": "2026-12-20",
+      "isAccessibleForFree": true,
+      "citation": [
+        "https://www.alloyti.com/resources"
+      ],
+      "image": "https://www.alloyti.com/assets/article-uns-grades-hero.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "ALLOYTI",
+        "sameAs": [
+          "https://www.linkedin.com/company/144237828/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ALLOYTI",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.alloyti.com/assets/logo-emblem.png"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/144237828/"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.alloyti.com/titanium-uns-grades-guide"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-light-header="1">
+  <div class="quickbar" id="quickbar">
+    <div class="container">
+      <span data-i18n="s486">Need a fast quote?</span>
+      <div class="quickbar-contact">
+        <span data-i18n="s487">Call / WhatsApp</span>
+        <a href="tel:+8618523283306">+86 185 2328 3306</a>
+        <span data-i18n="s529">Email</span>
+        <a class="quickbar-email" href="mailto:sales@alloyti.com">sales@alloyti.com</a>
+        <a class="quickbar-cta" href="/contact" data-i18n="s488">Get a quote</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header scrolled" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="ALLOYTI home">
+        <img class="brand-mark" src="assets/logo-emblem.webp" alt="ALLOYTI logo" width="36" height="36"> <span class="brand-word" data-i18n="s001">ALLOYTI</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="primaryNav">
+        <a href="/" data-i18n="nav.home"><span data-i18n="s004">Home</span></a>
+        <a href="/products" data-i18n="nav.products"><span data-i18n="s008">Products</span></a>
+        <a href="/alloys">Alloys</a>
+        <a href="/processing">Processing</a>
+        <a href="/about" data-i18n="nav.about"><span data-i18n="s023">About</span></a>
+        <a href="/quality" data-i18n="nav.quality"><span data-i18n="s043">Quality &amp; Service</span></a>
+        <a href="/faq" data-i18n="nav.faq"><span data-i18n="s010">FAQ</span></a>
+        <a href="/resources" class="is-active" data-i18n="s453"><span data-i18n="s453">Resources</span></a>
+        <a href="/contact" class="nav-contact" data-i18n="nav.contact"><span data-i18n="s012">Contact</span></a>        <div class="lang-switch" id="langSwitch">
+          <button class="lang-toggle" id="langToggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Switch language">
+            <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span class="lang-code" id="langCode">EN</span>
+            <svg class="lang-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox" aria-label="Language">
+            <li role="option" data-lang="en" class="is-active" aria-selected="true"><span class="lc">EN</span><span class="ln">English</span></li>
+            <li role="option" data-lang="zh"><span class="lc">中文</span><span class="ln">简体中文</span></li>
+            <li role="option" data-lang="ar" dir="rtl"><span class="lc">AR</span><span class="ln">العربية</span></li>
+            <li role="option" data-lang="ru"><span class="lc">RU</span><span class="ln">Русский</span></li>
+            <li role="option" data-lang="de"><span class="lc">DE</span><span class="ln">Deutsch</span></li>
+            <li role="option" data-lang="ko"><span class="lc">한국</span><span class="ln">한국어</span></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+    <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/resources">Technical library</a> › <span aria-current="page">Grades &amp; UNS numbers</span></nav>
+        <h1>Titanium Grades and UNS Numbers Guide: Complete Classification, Chemical Composition, Properties and Applications</h1>
+        <p class="page-lead">Titanium is not a single material. Different grades and alloys have different chemistry, mechanical properties, corrosion resistance and fabrication characteristics — understanding their grades and UNS numbers is essential when selecting and purchasing titanium products.</p>
+        <div class="article-meta">
+          <span>Grade &amp; Standard Reference</span>
+          <span>20 min read</span>
+          <span>Updated December 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quick-answer">
+      <div class="container">
+        <div class="prose">
+          <h2 data-i18n="s724">What is the difference between a titanium grade and a UNS number?</h2>
+          <p data-i18n="s725">An ASTM grade identifies chemistry and minimum properties inside a specific ASTM specification, while a UNS number is a unified identifier for a metal or alloy. Grade 5 is UNS R56400 (Ti-6Al-4V); Grade 9 is UNS R56320 (Ti-3Al-2.5V); Ti-6Al-6V-2Sn is R56620 and Ti-6Al-2Sn-4Zr-6Mo is R56260. Some specialised alloys are identified mainly by alloy name and UNS number rather than an ASTM grade. ALLOYTI is a sourcing and supply partner, not the manufacturer; grade, availability and documents are confirmed per order.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="prose">
+          <figure class="article-figure">
+            <img src="/assets/article-uns-grades-hero.webp" alt="Titanium element tile showing atomic number 22, symbol Ti and atomic mass 47.867" width="1200" height="675" fetchpriority="high" decoding="async">
+            <figcaption>Grades, UNS numbers and alloy designations are related but not interchangeable. Availability and documents are confirmed per order.</figcaption>
+          </figure>
+          <p>Titanium is an important engineering material used in aerospace, chemical processing, marine engineering, oil and gas, power generation, medical equipment and many other industries. Its strength-to-weight ratio, corrosion resistance and ability to perform in demanding environments make it suitable where conventional metals may not provide sufficient performance.</p>
+          <p>This guide covers commercially pure titanium, corrosion-resistant modified grades, common ASTM grades and specialised alloys such as Ti-6Al-6V-2Sn (R56620) and Ti-6Al-2Sn-4Zr-6Mo (R56260). The chemical compositions shown for alloy designations are typical or nominal descriptions, not complete acceptance limits.</p>
+
+          <div class="article-toc">
+            <p>In this guide</p>
+            <ol>
+              <li><a href="#designation">1. Understanding Titanium Grades and UNS Numbers</a></li>
+              <li><a href="#cp-grades">2. Commercially Pure Titanium Grades: Grades 1–4</a></li>
+              <li><a href="#noble-modified">3. Palladium- and Ruthenium-Modified Titanium Grades</a></li>
+              <li><a href="#common-alloys">4. Common Titanium Alloy Grades</a></li>
+              <li><a href="#specialised">5. Specialised Titanium Alloys: Important UNS Numbers</a></li>
+              <li><a href="#astm-grades">6. Additional ASTM Titanium Grades</a></li>
+              <li><a href="#chinese-grades">7. Chinese Titanium Grades and International Comparisons</a></li>
+              <li><a href="#product-standards">8. Common ASTM Standards for Titanium Products</a></li>
+              <li><a href="#selection">9. How to Select the Right Titanium Grade</a></li>
+              <li><a href="#rfq">10. What Information Should You Provide When Purchasing Titanium?</a></li>
+              <li><a href="#sourcing">11. Titanium Material Supply and Sourcing by ALLOYTI</a></li>
+              <li><a href="#faq">12. Frequently Asked Questions About Titanium Grades</a></li>
+            </ol>
+          </div>
+
+          <h2 id="designation">1. Understanding Titanium Grades and UNS Numbers</h2>
+          <p>Titanium materials are commonly identified through several designation systems:</p>
+          <ul class="article-list">
+            <li><strong>ASTM Grade</strong> — identifies a titanium grade within a specific ASTM material specification.</li>
+            <li><strong>UNS Number</strong> — a unified identification number for a metal or alloy.</li>
+            <li><strong>Alloy Designation</strong> — describes the main alloying elements, such as Ti-6Al-4V.</li>
+            <li><strong>National Standards</strong> — Chinese GB/T, European EN and other national material designations.</li>
+            <li><strong>Aerospace Specifications</strong> — AMS specifications for particular product forms and conditions.</li>
+          </ul>
+          <p>These designation systems are related but are not interchangeable.</p>
+          <ul class="article-list">
+            <li>Grade 5 titanium: UNS R56400, Ti-6Al-4V.</li>
+            <li>Grade 9 titanium: UNS R56320, Ti-3Al-2.5V.</li>
+            <li>Ti-6Al-6V-2Sn: UNS R56620.</li>
+            <li>Ti-6Al-2Sn-4Zr-6Mo: UNS R56260.</li>
+          </ul>
+          <p>Not every titanium alloy has an ASTM Grade number. Some specialised aerospace and industrial alloys are identified primarily by their alloy name, UNS number and applicable AMS specification.</p>
+
+          <h2 id="cp-grades">2. Commercially Pure Titanium Grades: Grades 1–4</h2>
+          <p>Commercially pure titanium contains relatively small amounts of alloying elements. Its mechanical properties are strongly influenced by oxygen, iron and other controlled elements. In general, strength increases from Grade 1 to Grade 4, while ductility and formability tend to decrease.</p>
+          <table class="spec-table">
+            <caption>Strength rises from Grade 1 to Grade 4; formability moves in the opposite direction.</caption>
+            <thead><tr><th>ASTM Grade</th><th>UNS Number</th><th>General Characteristics</th></tr></thead>
+            <tbody>
+              <tr><td>Grade 1</td><td>R50250</td><td>Lowest strength, excellent formability</td></tr>
+              <tr><td>Grade 2</td><td>R50400</td><td>Balanced strength and corrosion resistance</td></tr>
+              <tr><td>Grade 3</td><td>R50550</td><td>Higher strength than Grades 1 and 2</td></tr>
+              <tr><td>Grade 4</td><td>R50700</td><td>Highest strength among CP Grades 1–4</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Grade 1</strong> is the softest and most ductile commercially pure titanium grade. It provides excellent formability and corrosion resistance, making it suitable for deep drawing, forming and fabrication. Typical applications include chemical processing equipment, heat exchanger components, marine equipment and formed titanium parts.</p>
+          <p><strong>Grade 2</strong> is one of the most widely used titanium grades in industrial applications. It offers a practical balance of strength, ductility, corrosion resistance and weldability. Typical applications include chemical processing equipment, heat exchangers and condensers, seawater systems, industrial piping and pressure equipment.</p>
+          <p><strong>Grade 3</strong> offers higher strength than Grades 1 and 2 while retaining useful corrosion resistance. It is selected when additional mechanical strength is required.</p>
+          <p><strong>Grade 4</strong> has the highest strength among commercially pure titanium Grades 1–4. It is suitable for industrial and engineering applications requiring higher strength without moving to a conventional titanium alloy.</p>
+
+          <h2 id="noble-modified">3. Palladium- and Ruthenium-Modified Titanium Grades</h2>
+          <p>Palladium (Pd) and ruthenium (Ru) are noble metal additions used in selected titanium grades to improve corrosion resistance in certain reducing and acidic environments. These grades are particularly relevant to chemical processing and demanding corrosion-resistant applications.</p>
+          <p><strong>3.1 Palladium-Modified Titanium</strong></p>
+          <table class="spec-table">
+            <caption>Grade 7 and Grade 11 are palladium-modified commercially pure titanium. Grades 16 and 17 contain lower palladium additions. Grade 18 is a palladium-modified Ti-3Al-2.5V alloy; Grade 20 is a palladium-modified version of the Grade 19 alloy system; Grades 24 and 25 are palladium-modified Ti-6Al-4V alloys.</caption>
+            <thead><tr><th>Grade</th><th>UNS Number</th><th>Typical Composition or Addition</th></tr></thead>
+            <tbody>
+              <tr><td>Grade 7</td><td>R52400</td><td>CP titanium + 0.12–0.25% Pd</td></tr>
+              <tr><td>Grade 11</td><td>R52250</td><td>CP titanium + 0.12–0.25% Pd</td></tr>
+              <tr><td>Grade 16</td><td>R52402</td><td>CP titanium + 0.04–0.08% Pd</td></tr>
+              <tr><td>Grade 17</td><td>R52252</td><td>CP titanium + 0.04–0.08% Pd</td></tr>
+              <tr><td>Grade 18</td><td>R56322</td><td>Ti-3Al-2.5V + 0.04–0.08% Pd</td></tr>
+              <tr><td>Grade 20</td><td>R58645</td><td>Ti-3Al-8V-6Cr-4Zr-4Mo + 0.04–0.08% Pd</td></tr>
+              <tr><td>Grade 24</td><td>R56405</td><td>Ti-6Al-4V + 0.04–0.08% Pd</td></tr>
+              <tr><td>Grade 25</td><td>R56403</td><td>Ti-6Al-4V + Ni and Pd</td></tr>
+            </tbody>
+          </table>
+          <p><strong>3.2 Ruthenium-Modified Titanium</strong></p>
+          <table class="spec-table">
+            <caption>Grades 13, 14 and 15 are titanium-nickel-ruthenium alloys. Grades 26 and 27 are ruthenium-modified commercially pure titanium. Grade 28 is a ruthenium-modified Ti-3Al-2.5V alloy; Grade 29 is a ruthenium-modified Ti-6Al-4V ELI alloy.</caption>
+            <thead><tr><th>Grade</th><th>UNS Number</th><th>Typical Composition or Addition</th></tr></thead>
+            <tbody>
+              <tr><td>Grade 13</td><td>R53413</td><td>Ti-Ni-Ru alloy</td></tr>
+              <tr><td>Grade 14</td><td>R53414</td><td>Ti-Ni-Ru alloy</td></tr>
+              <tr><td>Grade 15</td><td>R53415</td><td>Ti-Ni-Ru alloy</td></tr>
+              <tr><td>Grade 26</td><td>R52404</td><td>CP titanium + 0.08–0.14% Ru</td></tr>
+              <tr><td>Grade 27</td><td>R52254</td><td>CP titanium + 0.08–0.14% Ru</td></tr>
+              <tr><td>Grade 28</td><td>R56323</td><td>Ti-3Al-2.5V + 0.08–0.14% Ru</td></tr>
+              <tr><td>Grade 29</td><td>R56404</td><td>Ti-6Al-4V ELI + 0.08–0.14% Ru</td></tr>
+            </tbody>
+          </table>
+          <div class="callout">
+            <p><strong>Important distinction:</strong> Grade 18 is palladium-modified Ti-3Al-2.5V, while Grade 28 is ruthenium-modified Ti-3Al-2.5V. These two grades have similar base alloy compositions but different noble metal additions.</p>
+          </div>
+
+          <h2 id="common-alloys">4. Common Titanium Alloy Grades</h2>
+          <p>Titanium alloys are developed by adding elements such as aluminium, vanadium, molybdenum, tin, zirconium, chromium and niobium. These alloying elements modify strength, toughness, heat resistance, fatigue performance and fabrication characteristics.</p>
+          <table class="spec-table">
+            <caption>Grade 5 and Grade 9 are among the most widely specified titanium alloys.</caption>
+            <thead><tr><th>Alloy / Grade</th><th>UNS Number</th><th>Typical Alloy Composition</th><th>Main Characteristics</th></tr></thead>
+            <tbody>
+              <tr><td>Grade 5</td><td>R56400</td><td>Ti-6Al-4V</td><td>High strength, widely used</td></tr>
+              <tr><td>Grade 6</td><td>R54520</td><td>Ti-5Al-2.5Sn</td><td>Good elevated-temperature properties</td></tr>
+              <tr><td>Grade 9</td><td>R56320</td><td>Ti-3Al-2.5V</td><td>Good strength and formability</td></tr>
+              <tr><td>Grade 12</td><td>R53400</td><td>Ti-0.3Mo-0.8Ni</td><td>Improved corrosion resistance</td></tr>
+              <tr><td>Grade 23</td><td>R56407</td><td>Ti-6Al-4V ELI</td><td>Extra-low-interstitial alloy</td></tr>
+              <tr><td>Ti-6Al-6V-2Sn</td><td>R56620</td><td>Ti-6Al-6V-2Sn</td><td>High strength, heat treatable</td></tr>
+              <tr><td>Ti-6Al-2Sn-4Zr-2Mo</td><td>R54620</td><td>Ti-6Al-2Sn-4Zr-2Mo</td><td>High-temperature strength</td></tr>
+              <tr><td>Ti-6Al-2Sn-4Zr-6Mo</td><td>R56260</td><td>Ti-6Al-2Sn-4Zr-6Mo</td><td>High strength, heat treatable</td></tr>
+              <tr><td>Ti-8Al-1Mo-1V</td><td>R54810</td><td>Ti-8Al-1Mo-1V</td><td>High-temperature applications</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Grade 5 (Ti-6Al-4V)</strong> is one of the most widely used titanium alloys worldwide, offering high strength, good fatigue performance and an excellent strength-to-weight ratio. Typical applications include aerospace structural components, industrial machinery, marine engineering, high-performance mechanical parts and oil and gas equipment.</p>
+          <p><strong>Grade 6 (Ti-5Al-2.5Sn)</strong> is an alpha titanium alloy offering good elevated-temperature performance and weldability under appropriate procedures. It is used in aerospace structures and selected high-temperature applications.</p>
+          <p><strong>Grade 9 (Ti-3Al-2.5V)</strong> combines good strength with useful ductility and formability. It is commonly used in titanium tubing, hydraulic systems and aerospace applications.</p>
+          <p><strong>Grade 12 (Ti-0.3Mo-0.8Ni)</strong> contains molybdenum and nickel to improve corrosion resistance in certain industrial environments. It is used in chemical processing equipment and other applications requiring enhanced corrosion performance.</p>
+          <p><strong>Grade 23 (Ti-6Al-4V ELI)</strong> is an extra-low-interstitial version of Ti-6Al-4V, with controlled levels of interstitial elements. Its applications include certain medical implant and aerospace applications. ELI means Extra Low Interstitial.</p>
+          <div class="callout">
+            <p><strong>Note:</strong> UNS R56407 is listed for Grade 23 in ASTM B265. UNS R56401 is associated with Ti-6Al-4V ELI under ASTM F136 for surgical implant applications. Buyers should follow the exact material designation and specification required by their project.</p>
+          </div>
+
+          <h2 id="specialised">5. Specialised Titanium Alloys: Important UNS Numbers</h2>
+          <p>In addition to standard ASTM Grade materials, many specialised titanium alloys are widely used in aerospace, energy, oil and gas, and high-performance engineering. These materials may be identified primarily by their alloy designation and UNS number rather than a conventional ASTM Grade.</p>
+          <p><strong>5.1 Ti-6Al-6V-2Sn (UNS R56620)</strong> — common name Ti-6-6-2. Chemical composition: Ti-6Al-6V-2Sn, with additional controlled elements such as iron and copper depending on the applicable specification. Characteristics: high strength potential, heat treatable, good strength-to-weight ratio and more limited weldability than Ti-6Al-4V. Typical applications include aerospace structural components, jet engine parts, rocket engine cases, forgings and high-strength mechanical components. This alloy is generally supplied in annealed or solution-treated and aged conditions, depending on the required properties and product specification.</p>
+          <p><strong>5.2 Ti-6Al-2Sn-4Zr-2Mo (UNS R54620)</strong> — common name Ti-6-2-4-2 or Ti-6242. This is a near-alpha titanium alloy designed for high-temperature strength and long-term stability. Typical characteristics include good tensile strength, creep resistance, toughness and suitability for elevated-temperature service. Applications include gas turbine compressor blades, compressor discs, impellers and aerospace structures. Some variants contain a small silicon addition to improve creep resistance; the exact designation and chemical composition must be confirmed against the relevant specification.</p>
+          <p><strong>5.3 Ti-6Al-2Sn-4Zr-6Mo (UNS R56260)</strong> — common name Ti-6-2-4-6 or Ti-6246. Typical nominal composition: aluminium 6%, tin 2%, zirconium 4%, molybdenum 6%, titanium balance. Characteristics include high strength, heat treatability, good strength-to-weight ratio and good corrosion resistance in selected service environments. Typical applications include aerospace engine components, compressor discs and impellers, oil and gas drilling equipment, subsea components, and high-strength shafts and housings. R56260 is particularly relevant to specialised industrial and energy-sector applications.</p>
+          <p><strong>5.4 Ti-8Al-1Mo-1V (UNS R54810)</strong> — common name Ti-8-1-1. This is an alpha-beta titanium alloy developed for applications requiring a combination of strength and elevated-temperature performance. Typical applications include aerospace structures and selected engine components.</p>
+          <p><strong>5.5 Ti-17 (UNS R58650)</strong> — typical composition Ti-5Al-2Sn-2Zr-4Mo-4Cr. Ti-17 is a high-strength, hardenable alpha-beta titanium alloy used in aerospace engine components and high-strength structural parts.</p>
+          <p><strong>5.6 Ti-15V-3Cr-3Sn-3Al (UNS R58153)</strong> — common name Ti-15-3. This is a metastable beta titanium alloy offering good formability in the solution-treated condition and the ability to develop high strength through aging. Typical applications include aerospace sheet components, formed structures and selected high-strength parts.</p>
+          <p><strong>5.7 Beta-C Titanium (UNS R58640)</strong> — common name Ti Beta-C, typical composition Ti-3Al-8V-6Cr-4Mo-4Zr. This is a high-strength beta titanium alloy used in aerospace components and other engineering applications requiring high strength and heat-treatment flexibility.</p>
+
+          <h2 id="astm-grades">6. Additional ASTM Titanium Grades</h2>
+          <p>ASTM B265-25 lists a wider range of titanium grades than the commonly discussed Grades 1–23. The following table provides an expanded reference for buyers and engineers. The exact requirements for each grade depend on the applicable product specification and material condition; not all grades are commonly available in every product form.</p>
+          <table class="spec-table">
+            <caption>ASTM Grade and UNS references based on ASTM B265-25. Confirm the current edition and exact scope with the producing mill before placing an order.</caption>
+            <thead><tr><th>ASTM Grade</th><th>UNS Number</th><th>Main Alloying Elements / Description</th></tr></thead>
+            <tbody>
+              <tr><td>Grade 1</td><td>R50250</td><td>Unalloyed titanium</td></tr>
+              <tr><td>Grade 2</td><td>R50400</td><td>Unalloyed titanium</td></tr>
+              <tr><td>Grade 3</td><td>R50550</td><td>Unalloyed titanium</td></tr>
+              <tr><td>Grade 4</td><td>R50700</td><td>Unalloyed titanium</td></tr>
+              <tr><td>Grade 5</td><td>R56400</td><td>Ti-6Al-4V</td></tr>
+              <tr><td>Grade 6</td><td>R54520</td><td>Ti-5Al-2.5Sn</td></tr>
+              <tr><td>Grade 7</td><td>R52400</td><td>CP titanium + Pd</td></tr>
+              <tr><td>Grade 9</td><td>R56320</td><td>Ti-3Al-2.5V</td></tr>
+              <tr><td>Grade 11</td><td>R52250</td><td>CP titanium + Pd</td></tr>
+              <tr><td>Grade 12</td><td>R53400</td><td>Ti-0.3Mo-0.8Ni</td></tr>
+              <tr><td>Grade 13</td><td>R53413</td><td>Ti-Ni-Ru</td></tr>
+              <tr><td>Grade 14</td><td>R53414</td><td>Ti-Ni-Ru</td></tr>
+              <tr><td>Grade 15</td><td>R53415</td><td>Ti-Ni-Ru</td></tr>
+              <tr><td>Grade 16</td><td>R52402</td><td>CP titanium + lower Pd addition</td></tr>
+              <tr><td>Grade 17</td><td>R52252</td><td>CP titanium + lower Pd addition</td></tr>
+              <tr><td>Grade 18</td><td>R56322</td><td>Ti-3Al-2.5V + Pd</td></tr>
+              <tr><td>Grade 19</td><td>R58640</td><td>Ti-3Al-8V-6Cr-4Zr-4Mo</td></tr>
+              <tr><td>Grade 20</td><td>R58645</td><td>Grade 19 alloy system + Pd</td></tr>
+              <tr><td>Grade 21</td><td>R58210</td><td>Ti-15Mo-3Al-2.7Nb-0.25Si</td></tr>
+              <tr><td>Grade 23</td><td>R56407</td><td>Ti-6Al-4V ELI</td></tr>
+              <tr><td>Grade 24</td><td>R56405</td><td>Ti-6Al-4V + Pd</td></tr>
+              <tr><td>Grade 25</td><td>R56403</td><td>Ti-6Al-4V + Ni and Pd</td></tr>
+              <tr><td>Grade 26</td><td>R52404</td><td>CP titanium + Ru</td></tr>
+              <tr><td>Grade 27</td><td>R52254</td><td>CP titanium + Ru</td></tr>
+              <tr><td>Grade 28</td><td>R56323</td><td>Ti-3Al-2.5V + Ru</td></tr>
+              <tr><td>Grade 29</td><td>R56404</td><td>Ti-6Al-4V ELI + Ru</td></tr>
+              <tr><td>Grade 30</td><td>R53530</td><td>Ti-Co-Pd alloy</td></tr>
+              <tr><td>Grade 31</td><td>R53532</td><td>Ti-Co-Pd alloy</td></tr>
+              <tr><td>Grade 32</td><td>R55111</td><td>Ti-5Al-1Sn-1Zr-1V-0.8Mo</td></tr>
+              <tr><td>Grade 33</td><td>R53442</td><td>Ti-Ni-Pd-Ru-Cr alloy</td></tr>
+              <tr><td>Grade 34</td><td>R53445</td><td>Ti-Ni-Pd-Ru-Cr alloy</td></tr>
+              <tr><td>Grade 35</td><td>R56340</td><td>Ti-4.5Al-2Mo-1.6V-0.5Fe-0.3Si</td></tr>
+              <tr><td>Grade 36</td><td>R58450</td><td>Ti-45Nb</td></tr>
+              <tr><td>Grade 37</td><td>R52815</td><td>Ti-1.5Al</td></tr>
+              <tr><td>Grade 38</td><td>R54250</td><td>Ti-4Al-2.5V-1.5Fe</td></tr>
+              <tr><td>Grade 39</td><td>R53390</td><td>Ti-Fe-Si alloy</td></tr>
+              <tr><td>Grade 40</td><td>R54407</td><td>Ti-3.9V-0.85Al-0.25Fe-0.25Si</td></tr>
+            </tbody>
+          </table>
+          <figure class="article-figure">
+            <img src="/assets/article-uns-grades-tubes.webp" alt="Heat exchanger tube bundles with perforated tube sheets in a workshop" width="1200" height="675" loading="lazy" decoding="async">
+            <figcaption>Grade 2 titanium tube is widely used in condensers and heat exchangers — specify ASTM B338 or the applicable standard.</figcaption>
+          </figure>
+
+          <h2 id="chinese-grades">7. Chinese Titanium Grades and International Comparisons</h2>
+          <p>Chinese titanium materials are commonly identified by TA, TC and TB designations.</p>
+          <table class="spec-table">
+            <caption>These are commonly used comparisons, not automatic material equivalences.</caption>
+            <thead><tr><th>Chinese Grade</th><th>Common International Comparison</th><th>General Description</th></tr></thead>
+            <tbody>
+              <tr><td>TA1</td><td>Similar to ASTM Grade 1</td><td>Commercially pure titanium</td></tr>
+              <tr><td>TA2</td><td>Similar to ASTM Grade 2</td><td>Commercially pure titanium</td></tr>
+              <tr><td>TA3</td><td>Similar to ASTM Grade 3</td><td>Commercially pure titanium</td></tr>
+              <tr><td>TA4</td><td>Similar to ASTM Grade 4</td><td>Commercially pure titanium</td></tr>
+              <tr><td>TC4</td><td>Similar to ASTM Grade 5</td><td>Ti-6Al-4V</td></tr>
+              <tr><td>TC4 ELI</td><td>Similar to Ti-6Al-4V ELI</td><td>Extra-low-interstitial titanium alloy</td></tr>
+            </tbody>
+          </table>
+          <p>Chemical composition, mechanical properties, product form, heat treatment and inspection requirements must be checked before substituting one standard for another.</p>
+
+          <h2 id="product-standards">8. Common ASTM Standards for Titanium Products</h2>
+          <p>Different titanium product forms are covered by different standards.</p>
+          <table class="spec-table">
+            <caption>A material grade and a product standard are different things.</caption>
+            <thead><tr><th>ASTM Standard</th><th>Product Form</th><th>Typical Applications</th></tr></thead>
+            <tbody>
+              <tr><td>ASTM B265</td><td>Titanium strip, sheet and plate</td><td>Industrial plates and sheets</td></tr>
+              <tr><td>ASTM B338</td><td>Titanium tubes for condensers and heat exchangers</td><td>Heat exchangers and condensers</td></tr>
+              <tr><td>ASTM B348</td><td>Titanium bars and billets</td><td>Machining and industrial components</td></tr>
+              <tr><td>ASTM B381</td><td>Titanium and titanium alloy forgings</td><td>Forged components</td></tr>
+              <tr><td>ASTM B861</td><td>Seamless titanium and titanium alloy pipe</td><td>Industrial piping</td></tr>
+              <tr><td>ASTM B862</td><td>Welded titanium and titanium alloy pipe</td><td>Industrial piping</td></tr>
+            </tbody>
+          </table>
+          <p>For example, Grade 2 identifies the material grade, while ASTM B265 identifies the product specification for titanium plate, sheet and strip. Always confirm the current edition and exact scope of the standard specified in the purchase order.</p>
+
+          <h2 id="selection">9. How to Select the Right Titanium Grade</h2>
+          <p>Choosing the right titanium grade requires an understanding of the actual operating environment and engineering requirements.</p>
+          <p><strong>1. Corrosion environment.</strong> Consider chemical type and concentration, operating temperature, flow velocity, seawater or process-water conditions, crevice corrosion risks and possible contamination. A titanium grade suitable for seawater service may not automatically be suitable for every acid environment.</p>
+          <p><strong>2. Mechanical requirements.</strong> Review tensile strength, yield strength, elongation, fatigue performance, toughness and design pressure.</p>
+          <p><strong>3. Product form.</strong> Confirm whether the project requires plate, sheet, strip, seamless tube, welded tube, pipe, round bar, billet or forging.</p>
+          <p><strong>4. Manufacturing requirements.</strong> Consider welding, machining, bending, forming, heat treatment and surface finishing.</p>
+          <p><strong>5. Certification and inspection.</strong> Depending on the project, buyers may require a Material Test Certificate (MTC), chemical analysis, mechanical test reports, dimensional inspection, non-destructive testing, third-party inspection and traceability documentation. Request the exact certificate type and inspection scope in the order.</p>
+          <figure class="article-figure">
+            <img src="/assets/article-uns-grades-ut.webp" alt="Ultrasonic testing probe scanning a titanium tube on inspection equipment" width="1200" height="675" loading="lazy" decoding="async">
+            <figcaption>Non-destructive testing such as ultrasonic inspection is specified per order; the inspection records belong to the producer or agreed inspection body.</figcaption>
+          </figure>
+
+          <h2 id="rfq">10. What Information Should You Provide When Purchasing Titanium?</h2>
+          <p>To obtain an accurate quotation, buyers should provide the following information:</p>
+          <ul class="article-list">
+            <li>Titanium grade and UNS number</li>
+            <li>Applicable ASTM, AMS or other standard</li>
+            <li>Product form</li>
+            <li>Dimensions and tolerances</li>
+            <li>Required quantity</li>
+            <li>Delivery condition</li>
+            <li>Surface finish</li>
+            <li>Inspection and testing requirements</li>
+            <li>Required certificates</li>
+            <li>Delivery destination</li>
+          </ul>
+          <p>For customised titanium products, drawings and detailed technical specifications are especially helpful. Providing complete information allows suppliers to evaluate material availability, processing requirements, lead time and quotation accuracy.</p>
+
+          <h2 id="sourcing">11. Titanium Material Supply and Sourcing by ALLOYTI</h2>
+          <p>ALLOYTI supports international buyers sourcing titanium materials for industrial applications. Our main product range includes Grade 2 titanium plates, Grade 2 titanium tubes, Grade 5 (TC4) titanium bars, customised titanium products and coordination of titanium machining and processing services.</p>
+          <p>We can coordinate material sourcing and processing according to project requirements. Material Test Certificates and third-party inspection can be arranged according to the confirmed order requirements and supply conditions.</p>
+          <p>Whether you need standard titanium materials or customised dimensions, send us your required grade, standard, dimensions, quantity and delivery destination. Our team will review your requirements and provide a quotation based on the specified material and product conditions.</p>
+          <p>Website: https://www.alloyti.com/ · Email: sales@alloyti.com</p>
+          <div class="callout">
+            <p><strong>ALLOYTI is a sourcing and supply partner, not the manufacturer.</strong> We do not own a mill, laboratory or certificates. Grades, availability, documents and supply scope are confirmed per order; certificates and inspection records belong to the producing mills or agreed inspection bodies.</p>
+          </div>
+
+          <h2 id="faq">12. Frequently Asked Questions About Titanium Grades</h2>
+          <p><strong>Q1: What is the most commonly used titanium grade in industrial applications?</strong> Grade 2 is widely used in industrial applications because of its balanced corrosion resistance, strength, formability and weldability. Grade 5 is also widely used where higher mechanical strength is required.</p>
+          <p><strong>Q2: What is the difference between Grade 2 and Grade 5 titanium?</strong> Grade 2 is commercially pure titanium, while Grade 5 is a Ti-6Al-4V alloy. Grade 5 provides much higher mechanical strength, while Grade 2 is commonly selected for corrosion-resistant industrial equipment.</p>
+          <p><strong>Q3: What is the difference between Grade 5 and Grade 23?</strong> Both are Ti-6Al-4V alloys. Grade 23 is an extra-low-interstitial version with more strictly controlled interstitial elements and different material requirements.</p>
+          <p><strong>Q4: What is UNS R56620?</strong> R56620 identifies Ti-6Al-6V-2Sn, also known as Ti-6-6-2. It is a high-strength, heat-treatable alpha-beta titanium alloy used in aerospace and other demanding engineering applications.</p>
+          <p><strong>Q5: What is UNS R56260?</strong> R56260 identifies Ti-6Al-2Sn-4Zr-6Mo, commonly called Ti-6-2-4-6 or Ti-6246. It is a high-strength titanium alloy used in aerospace, energy and oil and gas applications.</p>
+          <p><strong>Q6: Is Grade 2 titanium suitable for seawater applications?</strong> Grade 2 is widely used in seawater systems, including heat exchangers and condensers. However, final material selection should consider temperature, flow velocity, crevice conditions and other operating factors.</p>
+          <p><strong>Q7: Are Chinese TA2 and ASTM Grade 2 exactly the same?</strong> They are commonly treated as comparable commercially pure titanium grades, but they should not be considered automatically interchangeable. The actual chemical composition and mechanical properties must be verified against the specified standards.</p>
+          <p><strong>Q8: What documents should I request when purchasing titanium materials?</strong> Depending on the project, buyers may require an MTC, chemical analysis, mechanical test results, dimensional inspection records and third-party inspection reports.</p>
+          <div class="callout">
+            <p><strong>Technical Disclaimer:</strong> This guide is intended for general material identification and selection reference. The chemical compositions shown for alloy designations are typical or nominal descriptions, not complete acceptance limits. Actual material compliance must be verified against the applicable ASTM, AMS, EN, GB/T or other specified standard, including its edition, product form, heat treatment and inspection requirements. Always confirm the exact material designation and certification requirements before placing an order.</p>
+          </div>
+        </div>
+
+    <section class="section article-sources">
+      <div class="container">
+        <div class="prose">
+          <h2 data-i18n="s708">Sources and standards</h2>
+          <p data-i18n="s709">The technical data on this page is compiled from published standard specifications and from ALLOYTI's order-confirmation records. Standards are revised periodically: confirm the current edition and the exact requirements with the producing mill before you place an order. ALLOYTI is a supply and sourcing partner, not the manufacturer.</p>
+          <p class="source-specs"><span data-i18n="s710">Referenced specifications:</span> ASTM B265 &middot; ASTM B338 &middot; ASTM B348 &middot; ASTM B381 &middot; ASTM B861 &middot; ASTM B862</p>
+          <p class="source-links">ASTM International &middot; <a href="https://www.sae.org/standards/" target="_blank" rel="noopener">SAE International (AMS)</a> &middot; <a href="https://openstd.samr.gov.cn/bzgk/gb/" target="_blank" rel="noopener">China National Standards</a> &middot; <a href="/resources">ALLOYTI Technical Library</a></p>
+        </div>
+      </div>
+    </section>
+        <div class="cta-band">
+          <div>
+            <h2>Turn your grade and UNS number into a clear enquiry</h2>
+            <p>Send the grade, standard, product form, dimensions and quantity. We will confirm what is realistic and where a mill confirmation is needed.</p>
+          </div>
+          <a class="button button-primary" href="/contact">Request a quotation <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="ALLOYTI home">
+          <img class="brand-mark" src="assets/logo-emblem.webp" alt="ALLOYTI logo" width="36" height="36"> <span class="brand-word" data-i18n="s001">ALLOYTI</span>
+        </a>
+        <p class="footer-slogan" data-i18n="ui.slogan"><span data-i18n="s326">Built on Titanium. Driven by Technology.</span></p>
+        <p data-i18n="footer.brandDesc"><span data-i18n="s327">Titanium and titanium alloy sourcing, supply and technical support — plate, bar, tube, fasteners and precision forgings to ASTM, GB and AMS standards, exported to North America, Europe, the Middle East and Southeast Asia.</span></p>
+      </div>
+      <nav class="footer-col" aria-label="Product links">
+        <p class="footer-col-title" data-i18n="s008"><span data-i18n="s008">Products</span></p>
+        <a href="/titanium-plate" data-i18n="s014"><span data-i18n="s014">Titanium Plate &amp; Sheet</span></a>
+        <a href="/titanium-bar" data-i18n="s015"><span data-i18n="s015">Titanium Bar &amp; Rod</span></a>
+        <a href="/titanium-tube" data-i18n="s016"><span data-i18n="s016">Titanium Tube & Pipe</span></a>
+        <a href="/titanium-fasteners" data-i18n="s017"><span data-i18n="s017">Titanium Fasteners</span></a>
+        <a href="/titanium-daily-goods" data-i18n="s530"><span data-i18n="s530">Titanium Daily Goods</span></a>
+        <a href="/titanium-forgings" data-i18n="s018"><span data-i18n="s018">Forgings &amp; Machined Parts</span></a>
+      </nav>
+      <nav class="footer-col" aria-label="Company links">
+        <p class="footer-col-title" data-i18n="footer.colAbout"><span data-i18n="s057">Company</span></p>
+        <a href="/about" data-i18n="nav.about"><span data-i18n="s023">About</span></a>
+        <a href="/quality" data-i18n="nav.quality"><span data-i18n="s043">Quality &amp; Service</span></a>
+        <a href="/faq" data-i18n="nav.faq"><span data-i18n="s010">FAQ</span></a>
+        <a href="/resources" data-i18n="s453"><span data-i18n="s453">Resources</span></a>
+        <a href="/technical-services">Technical Services</a>
+        <a href="/applications" data-i18n="s584"><span data-i18n="s584">Applications</span></a>
+        <a href="/#showcase" data-i18n="nav.showcase"><span data-i18n="s328">Sourcing</span></a>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-col-title" data-i18n="footer.colContact"><span data-i18n="s012">Contact</span></p>
+        <a href="mailto:sales@alloyti.com" data-i18n="s019"><span data-i18n="s019">sales@alloyti.com</span></a>
+        <a href="https://wa.me/8618523283306" target="_blank" rel="noopener noreferrer" data-i18n="s020"><span data-i18n="s020">WhatsApp +86 185 2328 3306</span></a>
+        <a href="/contact" data-i18n="s021"><span data-i18n="s021">Send an enquiry ↗</span></a>
+        <span class="footer-addr" data-i18n="s445">High-Tech Avenue, Baoji, Shaanxi, China</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> <span data-i18n="s001">ALLOYTI</span></p>
+      <p data-i18n="ui.bottomTag"><span data-i18n="s329">TITANIUM · ASTM / DIN / ISO · Confirmed per order</span></p>
+      <a href="/privacy" data-i18n="s022"><span data-i18n="s022">Privacy Policy</span></a>
+      <a href="/terms" data-i18n="s557"><span data-i18n="s557">Terms of Sale</span></a>
+      <a href="/" data-i18n="ui.backTop"><span data-i18n="s330">Back to top ↑</span></a>
+    </div>
+  </footer>
+  <script src="analytics.min.js?v=20261217b"></script>
+  <script src="app.min.js?v=20261217b"></script>
+  <script src="chat.20261217b.min.js?v=20261217b"></script>
+  <!-- WA FLOAT v1 -->
+  <a class="wa-float" href="https://wa.me/8618523283306" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15h-.01c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.85-3.12-.2-.32a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23z"/><path d="M16.53 14.09c-.25-.12-1.47-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.79.97-.15.16-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+  </a>
+</body>
+</html>
