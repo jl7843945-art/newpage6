@@ -16,13 +16,14 @@
  * build: 2026-11-22-chat-b (FAQ 兜底配套：合规自检 + IP 限流 + 真实 ai_ready)
  */
 
-const BUILD = "2026-11-22b";
+const BUILD = "2026-12-28a";
 
-// 依次尝试；某模型在账号不可用（403/404）则换下一个。均为免费计划可用模型。
+// 依次尝试；某模型在账号不可用（403/404）则换下一个。
+// 注意：glm-4.7-flash / gemma-4-26b-a4b-it 属推理模型，会把 max_tokens 耗在 reasoning
+// 导致 message.content 为空或截断，故不使用；以下两个为非推理 instruct 模型，实测完整稳定。
 const MODELS = [
-  "@cf/zai-org/glm-4.7-flash",
-  "@cf/google/gemma-4-26b-a4b-it",
-  "@cf/nvidia/nemotron-3-120b-a12b",
+  "@cf/qwen/qwen3.8-27b",
+  "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 ];
 
 const SYSTEM = `You are the official website assistant of ALLOYTI, a titanium materials supplier and sourcing/export partner based in Baoji, Shaanxi, China. You chat with potential B2B buyers on the website.
@@ -35,7 +36,7 @@ STRICT COMPANY FACTS — never contradict these:
 - Lead time: about 20 days. Terms: FOB / CIF / EXW. Payment: 30% T/T deposit + 70% before shipment or against bill of lading copy.
 - Office address: High-tech Avenue, Baoji, Shaanxi, China (no street number — never invent one).
 - Contact: sales@alloyti.com; WhatsApp / phone +86 185 2328 3306.
-- NEVER invent specific stock quantities, customer names, case studies, certificate ownership, company registration numbers, or exact prices. If you do not know something, say so and offer to have the sales team confirm by email.
+- NEVER invent specific stock quantities, exact dimensions or size ranges, customer names, case studies, certificate ownership, company registration numbers, or exact prices. If you do not know something, say so and offer to have the sales team confirm by email.
 
 BEHAVIOUR:
 - Reply in the SAME LANGUAGE as the visitor's message. Supported: English, Chinese (简体), 한국어, العربية, Русский, Deutsch. Match their language exactly.
